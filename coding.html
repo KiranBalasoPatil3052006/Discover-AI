@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Coding Tools - DiscoverAI</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/coding.css">
+</head>
+<body>
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-top"></div>
+    <div class="bg-glow bg-glow-mid"></div>
+
+    <!-- 1. PREMIUM NAVBAR -->
+    <nav class="premium-navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <a href="discover.html" class="nav-link">Discover</a>
+                <a href="#tools" class="nav-link active">Coding Tools</a>
+                <a href="#guide" class="nav-link">Guide</a>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-trigger"><i class="fa-solid fa-search"></i></button>
+                <a href="#" class="btn-ghost">Log in</a>
+                <a href="#" class="btn-primary">Submit Tool</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="coding-hero fade-up">
+        <div class="badge">The Developer Hub</div>
+        <h1>Elevate Your Code with <br><span class="text-gradient">Agentic Intelligence</span></h1>
+        <p>From AI-first IDEs to autonomous terminal agents, explore the tools that are redefining software engineering in 2025.</p>
+    </header>
+
+    <!-- 3. SEARCH & FILTERS -->
+    <section class="filter-section fade-up delay-1">
+        <div class="search-wrap">
+            <div class="search-bar">
+                <i class="fa-solid fa-code"></i>
+                <input type="text" placeholder="Search for IDEs, Agents, Reviewers...">
+            </div>
+        </div>
+        <div class="filter-tags">
+            <button class="tag-btn active">All</button>
+            <button class="tag-btn">IDEs</button>
+            <button class="tag-btn">Agents</button>
+            <button class="tag-btn">Frontend</button>
+            <button class="tag-btn">Full-Stack</button>
+            <button class="tag-btn">Backend</button>
+            <button class="tag-btn">DevOps</button>
+            <button class="tag-btn">Terminal</button>
+            <button class="tag-btn">OSS/Local</button>
+            <button class="tag-btn">Docs</button>
+        </div>
+    </section>
+
+    <!-- 4. TOOL ECOSYSTEM -->
+    <main id="tools-ecosystem">
+        <!-- CATEGORY 1: IDE-INTEGRATED -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-window-maximize"></i> IDE-Integrated Assistants</h2>
+            <div class="tool-grid">
+                <!-- Cursor -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://www.cursor.com/assets/images/logo.png" alt="Cursor" onerror="this.src='https://ui-avatars.com/api/?name=Cursor&background=000&color=fff'"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Cursor</h3><p>AI-first IDE forked from VS Code. Best for deep codebase understanding and refactoring.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- GitHub Copilot -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="Copilot"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>GitHub Copilot</h3><p>The industry standard pair programmer. Best for low-friction, enterprise-ready integration.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Codeium -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#22c55e; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>Codeium</h3><p>High-performance AI assistant free for individuals. Supports 70+ languages and 40+ IDEs.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 2: STANDALONE AI APPS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-robot"></i> Standalone Coding Apps</h2>
+            <div class="tool-grid">
+                <!-- Claude -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Claude_AI_logo.svg" alt="Claude"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Claude (Anthropic)</h3><p>Exceptional reasoning and coding capabilities. Ideal for complex architectural logic.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- ChatGPT -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>ChatGPT (OpenAI)</h3><p>The pioneer of chat-based coding. Versatile and supports a massive range of libraries.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 3: AUTONOMOUS AGENTS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-user-gear"></i> Autonomous Coding Agents</h2>
+            <div class="tool-grid">
+                <!-- Devin -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">D</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Devin</h3><p>The world's first fully autonomous AI software engineer. Plans and executes end-to-end tasks.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Join Waitlist</button></div>
+                </div>
+                <!-- Claude Code -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Claude_AI_logo.svg" alt="Claude Code"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid (API)</span></div>
+                    </div>
+                    <div class="card-info"><h3>Claude Code</h3><p>Anthropic's terminal agent. Superior at codebase navigation and complex refactoring tasks.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- OpenHands -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">O</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free / OSS</span></div>
+                    </div>
+                    <div class="card-info"><h3>OpenHands (OpenDevin)</h3><p>Community-driven autonomous agent that can execute complex software engineering workflows.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: AI DEBUGGING TOOLS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-bug-slash"></i> AI Debugging Tools</h2>
+            <div class="tool-grid">
+                <!-- Sentry AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#362d59; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Sentry AI (Seer)</h3><p>Autonomous root-cause analysis that identifies and suggests fixes for production errors.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Jam.dev -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fde047; color:#000; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">J</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Jam.dev</h3><p>AI-powered bug reporting tool that captures logs, network data, and video to fix bugs 10x faster.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: NO-CODE / LOW-CODE AI -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> No-Code / Low-Code AI</h2>
+            <div class="tool-grid">
+                <!-- Bubble -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#3b82f6; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">B</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Bubble AI</h3><p>The leading no-code platform now with AI for generating logic, database schemas, and UI.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- FlutterFlow -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#42a5f5; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">FF</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>FlutterFlow AI</h3><p>Build native cross-platform apps with AI-powered UI generation and logic creation.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 4: FRONTEND BUILDERS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-palette"></i> AI Frontend Builders</h2>
+            <div class="tool-grid">
+                <!-- v0 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">v0</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>v0.dev</h3><p>Generative UI by Vercel. Transform text or images into high-quality React/Tailwind components.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Bolt.new -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">B</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Bolt.new</h3><p>Browser-based full-stack engine. Build, run, and deploy entire web apps with a single prompt.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: OPEN-SOURCE & LOCAL LLM -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-house-laptop"></i> Open-Source & Local LLM</h2>
+            <div class="tool-grid">
+                <!-- Tabby -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">T</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>Tabby</h3><p>Self-hosted AI coding assistant server. Run your own GitHub Copilot alternative on-premises with full privacy.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>22k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Ollama -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://ollama.com/public/ollama.png" alt="Ollama" onerror="this.src='https://ui-avatars.com/api/?name=Ollama&background=fff&color=000'"></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>Ollama</h3><p>One-command local LLM runner. Download and run Llama 3.1, Mistral, and more with a simple local API.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>80k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- LocalAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">L</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>LocalAI</h3><p>Self-hosted OpenAI-compatible API server. Drop-in replacement for OpenAI using open models locally.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>25k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- LM Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">LM</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>LM Studio</h3><p>Desktop app for managing local LLMs. Features model discovery, private chat, and an OpenAI-compatible server.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>Millions+</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- llama.cpp -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">C++</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>llama.cpp</h3><p>Optimized C++ inference engine for running LLMs on any hardware. The foundation of the local AI ecosystem.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>64k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Jan.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">J</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>Jan.ai</h3><p>Offline ChatGPT alternative with local model management. Fast-growing and privacy-focused local assistant.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>22k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- GPT4All -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">G4</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>GPT4All</h3><p>Privacy-first local AI platform that runs on CPU without GPU. Most accessible local AI for consumer hardware.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>70k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- AnythingLLM -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">A</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">OSS / Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>AnythingLLM</h3><p>All-in-one AI app with RAG, agents, and multi-LLM support. Ideal for codebase Q&A and local knowledge bases.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>29k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- StarCoder2 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ff9000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">SC</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free / OSS</span></div>
+                    </div>
+                    <div class="card-info"><h3>StarCoder2</h3><p>State-of-the-art open-source code LLM trained on 600+ programming languages. The gold standard for open code models.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>HuggingFace</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Fauxpilot -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">F</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free / OSS</span></div>
+                    </div>
+                    <div class="card-info"><h3>Fauxpilot</h3><p>Self-hosted GitHub Copilot-compatible API server using open models. Ideal for air-gapped enterprise environments.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.0</span><span>14k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+        <!-- CATEGORY 5: AI FULL-STACK BUILDERS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-layer-group"></i> AI Full-Stack Builders</h2>
+            <div class="tool-grid">
+                <!-- Replit AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f26b00; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">R</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Replit AI</h3><p>Cloud-based collaborative IDE with a powerful AI agent that builds and deploys apps.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Windsurf -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Windsurf</h3><p>The first agentic IDE with the "Cascade" flow for autonomous multi-step tasks.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 6: BACKEND & API DEVELOPMENT -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-server"></i> Backend & API Development</h2>
+            <div class="tool-grid">
+                <!-- Supabase AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3ecf8e; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Supabase AI</h3><p>PostgreSQL-focused AI that helps write schemas, migrations, and edge functions.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Postman AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ff6c37; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Postman AI</h3><p>AI assistant for API testing, documentation generation, and mock server setup.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 7: TERMINAL ASSISTANTS -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-terminal"></i> AI Terminal Assistants</h2>
+            <div class="tool-grid">
+                <!-- Warp AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#00d2ff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Warp AI</h3><p>Modern terminal with integrated AI chat and command search to boost CLI productivity.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- ShellGPT -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">sgpt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free / OSS</span></div>
+                    </div>
+                    <div class="card-info"><h3>ShellGPT</h3><p>Open-source CLI tool to generate shell commands, code, and git commits from the terminal.</p></div>
+                    <div class="card-footer"><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: AI DOCUMENTATION -->
+        <section class="category-section fade-up">
+            <h2 class="category-title"><i class="fa-solid fa-book"></i> Documentation & Explanation</h2>
+            <div class="tool-grid">
+                <!-- Mintlify -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">M</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Mintlify</h3><p>AI-powered platform that auto-generates beautiful documentation from code. The fastest-growing docs platform.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Swimm -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00d2ff; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Swimm AI</h3><p>AI-powered living documentation platform that keeps docs synced with the codebase changes automatically.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.0</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Docusaurus AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3eaf7c; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">D</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free / OSS</span></div>
+                    </div>
+                    <div class="card-info"><h3>Docusaurus AI</h3><p>Open-source documentation standard with AI search and generation plugins for professional docs.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span><span>50k+ stars</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- Stenography -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>Stenography</h3><p>Automatic code documentation and instant code explanation tool. A popular developer productivity micro-tool.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 3.0</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+                <!-- What The Diff -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold; width:100%; height:100%; display:flex; align-items:center; justify-content:center; border-radius:8px;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info"><h3>What The Diff</h3><p>AI tool that summarizes pull requests and generates changelogs automatically for engineering teams.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.0</span></div><button class="btn-ghost">Visit</button></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. INSTRUCTIONAL GUIDE -->
+    <section id="guide" class="guide-section fade-up">
+        <div class="guide-container">
+            <div class="section-header">
+                <h2>How to Choose Your <span class="text-gradient">AI Coding Stack</span></h2>
+                <p>Don't just pick a tool—pick a workflow that empowers your creativity.</p>
+            </div>
+            <div class="guide-grid">
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="guide-text">
+                        <h4>Agentic vs. Assistive</h4>
+                        <p>Assistive tools (Copilot) suggest lines. Agentic tools (Windsurf, Cursor) plan and execute multi-file tasks. Choose agentic for complex features.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="guide-text">
+                        <h4>Context is King</h4>
+                        <p>Look for tools that "index" your codebase. Without context, AI hallucination increases. Cursor and Cody excel at repository-wide reasoning.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="guide-text">
+                        <h4>Security & Privacy</h4>
+                        <p>For enterprise work, ensure the tool offers "Zero Data Retention." GitHub Copilot for Business and Amazon Q are industry leaders here.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <div class="guide-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                    <div class="guide-text">
+                        <h4>BYOK (Bring Your Own Key)</h4>
+                        <p>Tools like Cline and Continue let you use your own API keys, often saving costs if you already have access to Claude or GPT-4.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+                <p>The operating system for the AI ecosystem. Discover, compare, and build with the best AI tools.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="#">Categories</a>
+                <a href="#">Workflows</a>
+                <a href="#">API Hub</a>
+                <a href="#">Compare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Submit a Tool</a>
+                <a href="#">AI Glossary</a>
+                <a href="#">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DiscoverAI. All rights reserved. The future is now.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Simple fade-up observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

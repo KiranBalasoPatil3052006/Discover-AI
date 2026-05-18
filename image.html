@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Tools Hub | DiscoverAI</title>
+    <meta name="description" content="Discover the best AI text-to-image generators, editors, upscalers, background removers, and local open-source systems. Accelerating creative production in 2026.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/image.css">
+</head>
+<body class="category-page">
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-top" style="background: radial-gradient(ellipse, rgba(236, 72, 153, 0.15), transparent 70%);"></div>
+    <div class="bg-glow bg-glow-mid" style="background: radial-gradient(ellipse, rgba(219, 39, 119, 0.12), transparent 70%);"></div>
+
+    <!-- 1. PREMIUM NAVBAR -->
+    <nav class="premium-navbar">    
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <a href="discover.html" class="nav-link">Home</a>
+                <a href="coding.html" class="nav-link">Coding</a>
+                <a href="website-builders.html" class="nav-link">Builders</a>
+                <a href="video.html" class="nav-link">Video AI</a>
+                <a href="image.html" class="nav-link active">Image AI</a>
+                <a href="voice.html" class="nav-link">Voice AI</a>
+                <a href="music.html" class="nav-link">Music AI</a>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="login.html" class="btn-ghost">Log in</a>
+                <a href="signup.html" class="btn-primary" style="background: linear-gradient(135deg, var(--image-accent), var(--image-accent-secondary));">Join Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="category-hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content fade-up">
+            <span class="badge" style="background: rgba(236, 72, 153, 0.1); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.2);">Creative Ecosystem 2026</span>
+            <h1>AI <span class="text-gradient" style="background: linear-gradient(90deg, #ec4899, #db2777, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Image Generation</span> Hub</h1>
+            <p>Explore, search, and build with the best AI text-to-image generators, photo enhancers, design suites, and local open-source systems. Accelerating creative production in 2026.</p>
+            
+            <div class="search-bar-container">
+                <div class="search-wrap">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-image"></i>
+                        <input type="text" id="toolSearch" placeholder="Search 60+ image generators, editors, upscalers...">
+                        <button class="btn-search">Search Hub</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. QUICK FILTERS -->
+    <section class="filters-section fade-up">
+        <div class="filter-group">
+            <button class="filter-btn active" data-category="all">All Ecosystem</button>
+            <button class="filter-btn" data-category="text-to-image">Text-to-Image</button>
+            <button class="filter-btn" data-category="editing">AI Editors</button>
+            <button class="filter-btn" data-category="enhancement">Enhancement</button>
+            <button class="filter-btn" data-category="background-removal">Background Removal</button>
+            <button class="filter-btn" data-category="logo-branding">Logo & Branding</button>
+            <button class="filter-btn" data-category="avatars">Avatar Gen</button>
+            <button class="filter-btn" data-category="anime-illustration">Anime & Illustrate</button>
+            <button class="filter-btn" data-category="product-photography">Product Photo</button>
+            <button class="filter-btn" data-category="creative-suite">Creative Suite</button>
+            <button class="filter-btn" data-category="restoration">Restoration</button>
+            <button class="filter-btn" data-category="upscalers">Upscalers</button>
+            <button class="filter-btn" data-category="concept-art-3d">3D & Concept Art</button>
+            <button class="filter-btn" data-category="open-source">Open Source</button>
+            <button class="filter-btn" data-category="social-media">Social Media</button>
+        </div>
+    </section>
+
+    <!-- 4. TOOLS ECOSYSTEM -->
+    <main id="tools-ecosystem" class="tools-container">
+        
+        <!-- CATEGORY 1: AI TEXT-TO-IMAGE GENERATORS -->
+        <section class="category-section fade-up" id="text-to-image">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Text-to-Image Generators</h2>
+                    <p>AI systems that generate high-fidelity images from text prompts, supporting diverse artistic styles.</p>
+                </div>
+                <span class="tool-count">8 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Midjourney -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold; font-family:serif;">M</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Midjourney (V7)</h3>
+                        <p>The gold standard for AI-generated art. Renowned for unparalleled photorealism, complexity, and exceptional aesthetic coherence.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://midjourney.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- DALL·E 3 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10a37f; color:#fff; font-weight:bold;">D</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>DALL·E 3 (OpenAI)</h3>
+                        <p>Deeply integrated with ChatGPT, providing unparalleled prompt understanding, text rendering capability, and semantic correctness.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://openai.com/dall-e-3" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Flux -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">F</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Weights</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Flux (Black Forest Labs)</h3>
+                        <p>State-of-the-art open-weights model capable of generating jaw-dropping photorealistic details and complex scene compositions.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://blackforestlabs.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Ideogram -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#f43f5e; font-weight:bold;">I</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Ideogram (V3)</h3>
+                        <p>Market leader in generating crystal-clear text overlays on AI images, making it perfect for typography-heavy graphics and layouts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://ideogram.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Adobe Firefly -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fa0f00; color:#fff; font-weight:bold;">Af</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Adobe Firefly</h3>
+                        <p>Commercially safe AI image generator trained strictly on licensed and public domain images, perfect for enterprise usage.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://firefly.adobe.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Leonardo AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#ec4899; font-weight:bold;">L</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Leonardo AI</h3>
+                        <p>Feature-rich platform offering specialized custom models for gaming assets, canvas editing, and real-time generation flows.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://leonardo.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Recraft -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">R</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Recraft (V3)</h3>
+                        <p>Outstanding vector and raster graphic generator, offering precise design-level controls and stylistic brand consistency.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://recraft.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Playground -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#6366f1; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Playground AI</h3>
+                        <p>Web-based creative studio combining high-quality image generation with canvas editing and localized masking tools.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://playground.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 2: AI IMAGE EDITING TOOLS -->
+        <section class="category-section fade-up" id="editing">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-pen-to-square"></i> AI Image Editing Tools</h2>
+                    <p>Professional-grade editing tools utilizing neural networks to simplify background manipulation, pixel insertion, and color correction.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Photoshop -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#001e36; color:#00a6ff; font-weight:bold;">Ps</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Adobe Photoshop (AI)</h3>
+                        <p>The industry standard desktop photo editor, featuring advanced Generative Fill and Generative Expand powered by Adobe Firefly.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://adobe.com/photoshop" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Luminar Neo -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">LN</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Luminar Neo</h3>
+                        <p>AI-first desktop photo editor. Automates complex editing workflows like skin blemish removal, relighting, and sky replacement.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://skylum.com/luminar" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Pixlr -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f97316; color:#fff; font-weight:bold;">Px</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pixlr</h3>
+                        <p>Fast, browser-based image editor featuring AI-assisted object removal, automatic background switching, and templates.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://pixlr.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Fotor AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Ft</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Fotor AI Editor</h3>
+                        <p>All-in-one graphic design suite featuring one-click AI photo touch-ups, color corrections, and artistic filters.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://fotor.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 3: AI PHOTO ENHANCEMENT TOOLS -->
+        <section class="category-section fade-up" id="enhancement">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-circle-up"></i> AI Photo Enhancement Tools</h2>
+                    <p>Dedicated tools focusing on details recovery, motion blur removal, artifact correction, and intelligent HDR processing.</p>
+                </div>
+                <span class="tool-count">6 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Topaz Photo AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Tp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Topaz Photo AI</h3>
+                        <p>Elite professional desktop software that dynamically combines denoising, sharpening, and upscaling to maximize photo quality.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://topazlabs.com/photo-ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Remini -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ef4444; color:#fff; font-weight:bold;">Rm</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Remini</h3>
+                        <p>The global leader in transforming low-resolution, out-of-focus, or blurry historical portraits into ultra-sharp headshots.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://remini.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Topaz Gigapixel AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Gp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Topaz Gigapixel AI</h3>
+                        <p>Industry-standard standalone desktop image upscaler, enlarging graphics up to 600% while maintaining absolute detail integrity.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://topazlabs.com/gigapixel-ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Topaz Bloom -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Tb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Topaz Bloom</h3>
+                        <p>Advanced algorithmic tool specializing in recovering highly blown-out highlights and generating soft lens bloom effects.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://topazlabs.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- AVCLabs Photo Enhancer -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Av</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>AVCLabs Photo Enhancer</h3>
+                        <p>Automated multi-functional desktop utility focusing on portrait face enhancement, color calibration, and artifact cleanup.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://avclabs.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- VanceAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#8b5cf6; color:#fff; font-weight:bold;">Va</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>VanceAI</h3>
+                        <p>Cloud-based image processing platform featuring specialized tools for sharpening, colorizing, and bulk face touch-ups.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://vanceai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 4: AI BACKGROUND REMOVAL TOOLS -->
+        <section class="category-section fade-up" id="background-removal">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-scissors"></i> AI Background Removal Tools</h2>
+                    <p>Isolate subjects, strip complex backgrounds, and prepare high-definition transparent layers in milliseconds.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Remove.bg -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0ea5e9; color:#fff; font-weight:bold;">Rb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Remove.bg</h3>
+                        <p>The industry-pioneer and fastest background remover. Perfect for quick batch exports and robust developer API integrations.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://remove.bg" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- PhotoRoom -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ec4899; color:#fff; font-weight:bold;">Pr</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>PhotoRoom</h3>
+                        <p>Highly optimized mobile and web editor built specifically for e-commerce sellers, featuring instant shadows and templates.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://photoroom.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Clipdrop -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Cd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Clipdrop (Stability AI)</h3>
+                        <p>Suite of advanced visual tools featuring high-fidelity background isolation, relighting, and object swapping capabilities.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://clipdrop.co" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Pixelcut -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Pc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pixelcut</h3>
+                        <p>Ultra-fast visual design tool focusing on isolated image cutouts, custom drop shadows, and automatic product backdrops.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://pixelcut.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 5: AI LOGO & BRANDING TOOLS -->
+        <section class="category-section fade-up" id="logo-branding">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-copyright"></i> AI Logo & Branding Tools</h2>
+                    <p>Automatically generate business logos, style sheets, unified brand identity cards, and design guidelines.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Looka -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#a78bfa; font-weight:bold;">Lk</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Looka</h3>
+                        <p>Stunning logo creator that compiles dynamic logos and designs comprehensive brand assets, social media banners, and letterheads.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://looka.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Brandmark -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Bm</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Brandmark</h3>
+                        <p>Advanced branding system generating sophisticated visual identities with harmonized color sets, typography, and vector icons.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://brandmark.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Hatchful -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#95bf47; color:#fff; font-weight:bold;">Hf</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Hatchful (Shopify)</h3>
+                        <p>Completely free logo generator designed by Shopify to quickly create customized professional templates for digital businesses.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://hatchful.shopify.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- LogoAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ef4444; color:#fff; font-weight:bold;">La</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>LogoAI</h3>
+                        <p>Smart interactive logo creator designing high-quality scalable vector brands and complete business card mockups.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://logoai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Tailor Brands -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Tb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Tailor Brands</h3>
+                        <p>An all-in-one suite combining customized logo branding with domain setup, LLC filings, and professional digital footprints.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://tailorbrands.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 6: AI AVATAR GENERATORS -->
+        <section class="category-section fade-up" id="avatars">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-user-astronaut"></i> AI Avatar Generators</h2>
+                    <p>Convert standard snapshots or selfies into artistic, highly detailed digital avatars or fully-rigged 3D characters.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Lensa AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Ls</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Lensa AI</h3>
+                        <p>The viral pioneer of styled self-portrait art, utilizing fine-tuned neural models to render graphics in dozens of visual genres.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://prisma-labs.co/lensa" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Artbreeder -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f43f5e; color:#fff; font-weight:bold;">Ab</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Artbreeder</h3>
+                        <p>A highly collaborative breeding canvas that allows creators to mix, morph, and customize portrait structures and landscapes.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://artbreeder.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Ready Player Me -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Rp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Ready Player Me</h3>
+                        <p>Leading cross-game 3D avatar engine, generating fully customizable and rigged 3D models from a single camera photograph.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://readyplayer.me" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Fotor AI Headshots -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Ft</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Fotor AI Headshots</h3>
+                        <p>Converts everyday causal snapshots into high-end, professional corporate headshots perfect for LinkedIn and portfolios.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://fotor.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 7: AI ANIME & ILLUSTRATION TOOLS -->
+        <section class="category-section fade-up" id="anime-illustration">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-palette"></i> AI Anime & Illustration Tools</h2>
+                    <p>Highly specialized generative models fine-tuned to recreate comic panels, hand-drawn styles, and high-fidelity anime art.</p>
+                </div>
+                <span class="tool-count">3 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- NovelAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b3f72; color:#fff; font-weight:bold;">Na</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>NovelAI</h3>
+                        <p>Elite text-to-image engine meticulously optimized for anime art, manga panel designs, and complex novel illustrations.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://novelai.net" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Nijijourney -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold; font-family:serif;">Nj</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Nijijourney</h3>
+                        <p>A premier collaboration between Midjourney and Sizigi Studios, setting the standard for stunning and stylistic anime graphics.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://nijijourney.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Waifu Diffusion -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Wd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Waifu Diffusion</h3>
+                        <p>Community-run, open-weights diffusion model specifically fine-tuned for high-quality, uncensored anime character creation.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 8: AI PRODUCT PHOTOGRAPHY TOOLS -->
+        <section class="category-section fade-up" id="product-photography">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-shirt"></i> AI Product Photography Tools</h2>
+                    <p>Convert simple smartphone product shots into highly polished studio-grade commercial photography with realistic lighting.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Pebblely -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ec4899; color:#fff; font-weight:bold;">Pb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pebblely</h3>
+                        <p>Instantly replaces standard flat product backgrounds with breathtaking visual environments complete with reflections.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://pebblely.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Booth AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Ba</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Booth AI</h3>
+                        <p>Generate highly realistic advertising shoots featuring human models holding your product from text prompts and base images.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://booth.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Flair AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Fl</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Flair AI</h3>
+                        <p>Visual drag-and-drop design tool customized for brand goods, allowing creators to assemble complex 3D rendering scenes.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://flair.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Claid AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#60a5fa; font-weight:bold;">Cl</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Claid AI</h3>
+                        <p>E-commerce platform correcting flat lighting, pixelated backgrounds, and canvas ratios to optimize online conversion rates.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://claid.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 9: AI DESIGN & CREATIVE SUITE TOOLS -->
+        <section class="category-section fade-up" id="creative-suite">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-cubes"></i> AI Design & Creative Suite Tools</h2>
+                    <p>Complete design work suites integrating typography, template assets, and AI pipelines inside unified canvases.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Canva AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00c4cc; color:#fff; font-weight:bold;">Cv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Canva AI (Magic Studio)</h3>
+                        <p>Creative design leader featuring robust magic tools: text-to-image generator, smart background expander, and one-click edit shifts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://canva.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Adobe Express AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ff3f00; color:#fff; font-weight:bold;">Ax</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Adobe Express AI</h3>
+                        <p>Adobe's browser design workspace featuring Firefly generators, template layers, and instantaneous standard resizing.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://adobe.com/express" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Kittl AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#facc15; font-weight:bold;">Kt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Kittl AI</h3>
+                        <p>High-end artistic vector editor featuring AI text effects, customized graphic assets, and repeating pattern generators.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://kittl.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Designs.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">Da</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Designs.ai</h3>
+                        <p>Comprehensive creative portal generating vector designs, video clips, logos, and mockups from simple brief descriptions.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://designs.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 10: AI IMAGE RESTORATION TOOLS -->
+        <section class="category-section fade-up" id="restoration">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-clock-rotate-left"></i> AI Image Restoration Tools</h2>
+                    <p>Repair, clean up, colorize, and rebuild damaged physical film scans or degraded low-resolution photos.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- GFPGAN -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0f172a; color:#38bdf8; font-weight:bold;">Gg</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>GFPGAN</h3>
+                        <p>Elite open-source facial restoration algorithm designed to recover realistic facial structures from pixelated portraits.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- DeOldify -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#10b981; font-weight:bold;">Do</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>DeOldify</h3>
+                        <p>State-of-the-art deep learning model specialized in colorizing historical black-and-white photographs with realistic hues.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://github.com/jantic/DeOldify" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- RestorePhotos.io -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0ea5e9; color:#fff; font-weight:bold;">Rp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RestorePhotos.io</h3>
+                        <p>Beautiful, free open-source web application designed to restore blurry face photos using Replicate APIs and next-gen GAN models.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://restorephotos.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- RetroFix -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Rf</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RetroFix</h3>
+                        <p>Community-built restoration utility focusing on scratch removal, dust spot correction, and chemical damage repair on physical film.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- CodeFormer -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#6366f1; font-weight:bold;">Cf</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>CodeFormer</h3>
+                        <p>Advanced blind face restoration algorithm that excels at resolving severe degradation, motion blur, and heavy compression artifacts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 11: AI IMAGE UPSCALERS -->
+        <section class="category-section fade-up" id="upscalers">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-maximize"></i> AI Image Upscalers</h2>
+                    <p>Enlarge and double-sample graphics, adding realistic textures, noise mapping, and clean outlines.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Magnific AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#ec4899; font-weight:bold;">Mg</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Magnific AI</h3>
+                        <p>Absolute industry leader in generative upscaling, hallucinating jaw-dropping high-fidelity details, textures, and clarity in any low-res input.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://magnific.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Upscayl -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ff5a5f; color:#fff; font-weight:bold;">Us</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Upscayl</h3>
+                        <p>Elite free desktop application performing ultra-high-speed AI image upscaling locally, utilizing advanced Vulkan models.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://upscayl.org" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Topaz Gigapixel AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Gp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Topaz Gigapixel AI</h3>
+                        <p>Industry-standard standalone desktop image upscaler, enlarging graphics up to 600% while maintaining absolute detail integrity.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://topazlabs.com/gigapixel-ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Imgupscaler AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Iu</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Imgupscaler AI</h3>
+                        <p>Simple, lightning-fast browser-based bulk image upscaler focusing on anime, portrait, and product graphics.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://imgupscaler.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 12: AI 3D IMAGE & CONCEPT ART TOOLS -->
+        <section class="category-section fade-up" id="concept-art-3d">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-cube"></i> AI 3D Image & Concept Art Tools</h2>
+                    <p>Convert 2D concepts into structured game assets, 3D meshes, Gaussian splats, or visual pipelines.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Meshy AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#10b981; font-weight:bold;">Ms</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Meshy AI</h3>
+                        <p>Generates stunning, fully texturized 3D models from simple text prompts or 2D images in under a minute, great for game assets.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://meshy.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Kaedim -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#6366f1; color:#fff; font-weight:bold;">Kd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Kaedim</h3>
+                        <p>Converts 2D concept art and images into production-ready, clean 3D game models with automated UV unwrapping.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://kaedim3d.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Scenario AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Sc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Scenario AI</h3>
+                        <p>Fine-tune custom generative models with your own art style to create high-velocity gaming concept assets.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://scenario.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Luma AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Lu</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Luma AI (3D Capture)</h3>
+                        <p>State-of-the-art NeRF and Gaussian Splatting engine that generates photorealistic interactive 3D assets from mobile video.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://lumalabs.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 13: OPEN-SOURCE AI IMAGE TOOLS -->
+        <section class="category-section fade-up" id="open-source">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-code-branch"></i> Open-Source AI Image Tools</h2>
+                    <p>Self-hosted, transparent, and completely customizable generative setups running locally on consumer hardware.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Stable Diffusion -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Sd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Stable Diffusion (SDXL / SD3)</h3>
+                        <p>The foundation of open generative AI. Runs fully locally with absolute customization over models, controlnets, and styling.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://stability.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- ComfyUI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#22c55e; font-weight:bold;">Cu</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ComfyUI</h3>
+                        <p>Powerful, node-based visual flowchart interface designed for Stable Diffusion, offering complete pipeline design controls.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- AUTOMATIC1111 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e293b; color:#fff; font-weight:bold;">A1</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>AUTOMATIC1111</h3>
+                        <p>The most popular web browser interface for Stable Diffusion, packed with extensions, script support, and inpainting tools.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- InvokeAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">Ia</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>InvokeAI</h3>
+                        <p>Professional desktop creative workspace for Stable Diffusion, featuring unified canvases, masking, and layout engines.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://invoke-ai.github.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Fooocus -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Fo</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Fooocus</h3>
+                        <p>Streamlined offline image generator inspired by Midjourney, focusing on high-quality outputs with absolute ease of use.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://github.com/lllyasviel/Fooocus" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 14: AI SOCIAL MEDIA IMAGE TOOLS -->
+        <section class="category-section fade-up" id="social-media">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-hashtag"></i> AI Social Media Image Tools</h2>
+                    <p>Automate branding layout creation, video thumbnails, high-converting ads, and calendar posts in batch prompts.</p>
+                </div>
+                <span class="tool-count">7 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Canva AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00c4cc; color:#fff; font-weight:bold;">Cv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Canva AI (Magic Studio)</h3>
+                        <p>Creative design leader featuring robust magic tools: text-to-image generator, smart background expander, and one-click edit shifts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://canva.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Predis.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">Pa</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Predis.ai</h3>
+                        <p>Complete social media generator compiling image posts, scheduling copy, relevant hashtags, and calendars from simple prompts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://predis.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- YourThumbnailAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ef4444; color:#fff; font-weight:bold;">Yt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>YourThumbnailAI</h3>
+                        <p>Specialized graphic assistant designed to compile eye-catching, high-contrast YouTube and social feed thumbnail designs.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://yourthumbnail.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Pixelied -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Pi</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pixelied</h3>
+                        <p>High-velocity image editor featuring quick background replacements, collage makers, and beautiful visual templates.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://pixelied.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Pixily -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f43f5e; color:#fff; font-weight:bold;">Py</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Pixily</h3>
+                        <p>Digital marketing designer engineered to generate highly clickable visual advertisements from custom brand specs.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://pixily.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Social Butler -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">Sb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Social Butler</h3>
+                        <p>Automated visual pipeline delivering scheduled branding assets matching corporate design guidelines directly to feeds.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://socialbutler.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Imaiger -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Im</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Imaiger</h3>
+                        <p>Bulk search and creative canvas assistant engineered to discover and organize trending layouts on social media networks.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://imaiger.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+                <p>The operating system for the AI ecosystem. Discover, compare, and build with the best AI tools.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="#">Categories</a>
+                <a href="#">Workflows</a>
+                <a href="#">API Hub</a>
+                <a href="#">Compare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Submit a Tool</a>
+                <a href="#">AI Glossary</a>
+                <a href="#">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DiscoverAI. All rights reserved. The future is now.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particle Animation Script -->
+    <script>
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let w, h;
+        let mouse = { x: null, y: null, radius: 150 };
+
+        function init() {
+            w = canvas.width = canvas.parentElement.offsetWidth;
+            h = canvas.height = canvas.parentElement.offsetHeight;
+            particles = [];
+            for (let i = 0; i < 80; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                // Soft glowing pink particles
+                this.color = `rgba(236, 72, 153, ${Math.random() * 0.2 + 0.05})`;
+                this.originalX = this.x;
+                this.originalY = this.y;
+            }
+            update() {
+                // Movement
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Mouse Interaction
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < mouse.radius) {
+                        const forceDirectionX = dx / distance;
+                        const forceDirectionY = dy / distance;
+                        const maxDistance = mouse.radius;
+                        const force = (maxDistance - distance) / maxDistance;
+                        const directionX = forceDirectionX * force * 5;
+                        const directionY = forceDirectionY * force * 5;
+                        this.x -= directionX;
+                        this.y -= directionY;
+                    }
+                }
+
+                // Boundaries
+                if (this.x > w) this.x = 0;
+                if (this.x < 0) this.x = w;
+                if (this.y > h) this.y = 0;
+                if (this.y < 0) this.y = h;
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, w, h);
+            
+            // Draw connections using soft pink line traces
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 120) {
+                        ctx.strokeStyle = `rgba(236, 72, 153, ${0.15 * (1 - distance / 120)})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        window.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        init();
+        animate();
+    </script>
+
+    <script src="assets/js/discover.js"></script>
+</body>
+</html>

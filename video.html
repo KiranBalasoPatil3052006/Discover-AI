@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Tools Hub | Cinematic Intelligence | DiscoverAI</title>
+    <meta name="description" content="Explore the ultimate database of AI video generators, editors, avatar systems, and cinematic AI tools. Build your next video 10x faster.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/video.css">
+</head>
+<body class="category-page">
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-top" style="background: radial-gradient(ellipse, rgba(139, 92, 246, 0.15), transparent 70%);"></div>
+    <div class="bg-glow bg-glow-mid" style="background: radial-gradient(ellipse, rgba(217, 70, 239, 0.12), transparent 70%);"></div>
+
+    <!-- 1. PREMIUM NAVBAR -->
+    <nav class="premium-navbar">    
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <a href="discover.html" class="nav-link">Home</a>
+                <a href="coding.html" class="nav-link">Coding</a>
+                <a href="website-builders.html" class="nav-link">Builders</a>
+                <a href="video.html" class="nav-link active">Video AI</a>
+                <a href="image.html" class="nav-link">Image AI</a>
+                <a href="voice.html" class="nav-link">Voice AI</a>
+                <a href="music.html" class="nav-link">Music AI</a>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="login.html" class="btn-ghost">Log in</a>
+                <a href="signup.html" class="btn-primary" style="background: linear-gradient(135deg, var(--video-accent), var(--video-accent-secondary));">Join Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="category-hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content fade-up">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.1); color: #a78bfa; border: 1px solid rgba(139, 92, 246, 0.2);">Cinematic Ecosystem 2026</span>
+            <h1>AI <span class="text-gradient" style="background: linear-gradient(90deg, #8b5cf6, #d946ef, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Video Generation</span> Hub</h1>
+            <p>The most comprehensive database of AI video generators, cinematic AI, and automated production tools. Redefining visual storytelling for creators.</p>
+            
+            <div class="search-bar-container">
+                <div class="search-wrap">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-clapperboard"></i>
+                        <input type="text" id="toolSearch" placeholder="Search for video generators, editors, or avatar tools...">
+                        <button class="btn-search">Search Video AI</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="filters-section fade-up">
+        <div class="filter-group">
+            <button class="filter-btn active" data-category="all">All Ecosystem</button>
+            <button class="filter-btn" data-category="text-to-video">Text-to-Video</button>
+            <button class="filter-btn" data-category="editing">Video Editing</button>
+            <button class="filter-btn" data-category="vfx-cinematic">VFX & Cinematic</button>
+            <button class="filter-btn" data-category="avatars">AI Avatars</button>
+            <button class="filter-btn" data-category="short-form">Short-Form</button>
+            <button class="filter-btn" data-category="social-media">Social Media</button>
+            <button class="filter-btn" data-category="animation">Animation</button>
+            <button class="filter-btn" data-category="enhancement">Enhancement</button>
+            <button class="filter-btn" data-category="dubbing">Dubbing</button>
+            <button class="filter-btn" data-category="subtitles">Subtitles</button>
+            <button class="filter-btn" data-category="youtube">YouTube</button>
+            <button class="filter-btn" data-category="screen-recording">Screen Record</button>
+            <button class="filter-btn" data-category="live-streaming">Live/Stream</button>
+            <button class="filter-btn" data-category="open-source">Open Source</button>
+        </div>
+    </section>
+
+    <!-- 4. TOOLS ECOSYSTEM -->
+    <main id="tools-ecosystem" class="tools-container">
+        
+        <section class="category-section fade-up" id="text-to-video">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Text-to-Video Generators</h2>
+                    <p>Cinematic AI systems that generate high-fidelity videos from text prompts and descriptions.</p>
+                </div>
+                <span class="tool-count">11 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Runway -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">R</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Runway Gen-3</h3><p>Industry-leading multimodal video generation. High-fidelity cinematic clips from text, images, or video. Quality up to 4K.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://runwayml.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Sora -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="Sora"></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>OpenAI Sora 2</h3><p>Advanced multimodal video generation with high prompt understanding. Creates longer, coherent narratives with high realism.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://sora.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Kling AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ff4f00; color:#fff; font-weight:bold;">K</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Kling AI</h3><p>Exceptional motion consistency and human anatomy rendering. Known for high-quality, realistic video generation.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://klingai.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Luma Dream Machine -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">L</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Luma AI Ray3</h3><p>Expressive, dreamlike video generation with advanced keyframe control and character reference tools.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://lumalabs.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Pika -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Pika v2.0</h3><p>User-friendly platform for creative exploration and social content. Features innovative Pikatwists and 1080p output.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://pika.art" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- PixVerse -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">PV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>PixVerse</h3><p>Fast, affordable video generation optimized for social media content. Supports up to 1080p resolution.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://pixverse.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Haiper -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">H</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Haiper AI</h3><p>Realistic and animated video generation focused on accessibility and speed. Great for quick creative iterations.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://haiper.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Genmo -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">G</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Genmo Mochi</h3><p>Open-source video and animation generation. Creates 3D scenes and motion graphics from text prompts.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://genmo.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Vidboard -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">VB</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Vidboard AI</h3><p>Generate engaging videos with customizable avatars and multilingual voice options for presentations.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.4</span></div><a href="https://vidboard.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Steve AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f97316; color:#fff; font-weight:bold;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Steve AI</h3><p>Quickly generate videos from text, voice, and other inputs. Streamlined for rapid content creation.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://steve.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- InVideo -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">IV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>InVideo AI</h3><p>Generate full-length produced videos with script, scenes, voiceover, and music from a single prompt.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://invideo.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-section fade-up" id="editing">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-scissors"></i> AI Video Editing & VFX</h2>
+                    <p>AI-powered editors that automate the tedious parts of production, from trimming to object removal.</p>
+                </div>
+                <span class="tool-count">8 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Adobe Premiere Pro -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00005b; color:#fff; font-weight:bold;">Pr</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Adobe Premiere Pro</h3><p>Industry standard NLE with Generative Extend, Text-Based Editing, and Enhance Speech AI features.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://adobe.com/premiere" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- DaVinci Resolve -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">DR</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>DaVinci Resolve 19</h3><p>Professional color grading and editing with Neural Engine for IntelliTrack AI and Magic Mask isolation.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://blackmagicdesign.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Descript -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">D</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Descript</h3><p>Revolutionary "edit video by editing text" workflow. Includes filler word removal and studio sound AI.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://descript.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- VEED.io -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">V</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>VEED.io</h3><p>All-in-one browser editor with AI subtitles, text-to-video, noise removal, and screen recording.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://veed.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Kapwing -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">K</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Kapwing</h3><p>Collaborative editor with AI smart cut, auto-reframe, text-to-speech, and magic subtitles.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://kapwing.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Filmora AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00b4d8; color:#fff; font-weight:bold;">Fi</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Filmora AI</h3><p>User-friendly editor with AI smart cut, auto-reframe, text-to-video, and professional audio cleanup.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://filmora.wondershare.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Wisecut -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Wisecut</h3><p>AI editor that automatically cuts silences and adds background music that fits your video's flow.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://wisecut.video" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Wonder Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">WS</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Wonder Studio</h3><p>Automatically animates, lights, and composes CG characters into live-action scenes using AI.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://autodesk.com/flow-studio" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CATEGORY: AI VFX & CINEMATIC TOOLS -->
+        <section class="category-section fade-up" id="vfx-cinematic">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-film"></i> AI VFX & Cinematic Tools</h2>
+                    <p>Advanced AI for visual effects, relighting, scene composition, and cinematic transformations.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Autodesk Flow Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">AF</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Autodesk Flow Studio</h3><p>Cloud AI toolset (formerly Wonder Studio) that transforms live-action footage into editable CG scenes with MoCap.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://autodesk.com/flow-studio" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Beeble SwitchLight -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">B</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Beeble SwitchLight 2.0</h3><p>AI relighting technology that simulates PBR texture passes for live-action video, enabling full scene relighting.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://beeble.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Boris FX -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">BFX</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Boris FX Silhouette</h3><p>Industry-standard roto and paint tool with AI nodes for matte refinement and depth map generation.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://borisfx.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Luma Ray3 Modify -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">L</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Luma Ray3 Modify</h3><p>Advanced VFX features: character reference, wardrobe/environment swap, and virtual product placement.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://lumalabs.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 3: AI AVATAR GENERATORS -->
+        <section class="category-section fade-up" id="avatars">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-user-astronaut"></i> AI Avatar Video Generators</h2>
+                    <p>Create professional spokesperson videos with digital humans and high-fidelity lip-syncing.</p>
+                </div>
+                <span class="tool-count">6 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Synthesia -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Synthesia</h3><p>Enterprise-grade platform for professional AI avatar videos in 140+ languages. Used for training and marketing.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://synthesia.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- HeyGen -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">HG</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>HeyGen</h3><p>Fast, collaborative AI video production with 700+ avatars, voice cloning, and full-body avatars.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://heygen.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- D-ID -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">D</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>D-ID Studio</h3><p>Turns photos into talking avatars using GPT-3 and facial animation. Industry leader in photorealistic avatars.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://d-id.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Elai.io -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">E</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Elai.io</h3><p>AI video platform for creating educational and marketing content with customizable avatars from text.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://elai.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- DeepBrain AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">DB</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>DeepBrain AI</h3><p>Professional video generation using realistic AI avatars and text-to-speech for training and news.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://deepbrain.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Colossyan -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Colossyan Creator</h3><p>AI platform for e-learning and training. Supports SCORM integration and 200+ diverse avatars.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://colossyan.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 4: AI SHORT-FORM TOOLS -->
+        <section class="category-section fade-up" id="short-form">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-bolt"></i> AI Short-Form Content Tools</h2>
+                    <p>Automate your social media presence by converting long videos into viral Reels, TikToks, and Shorts.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Opus Clip -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">O</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Opus Clip</h3><p>Generative AI video tool that repurposes long videos into high-quality viral shorts with one click and face tracking.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://opus.pro" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Vizard -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">V</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Vizard.ai</h3><p>Turn webinars and long-form recordings into social-ready video clips automatically with AI highlight identification.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://vizard.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Vidyo.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Vi</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Vidyo.ai</h3><p>Repurpose long-form content like podcasts and webinars into social clips with auto-captions and social publishing.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://vidyo.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Klap.app -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">K</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Klap.app</h3><p>AI-powered tool to turn YouTube videos into viral TikToks and Reels with auto-reframing and clean workflow.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://klap.app" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Submagic -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Submagic</h3><p>Generate viral captions and animated subtitles with emojis for your short-form content automatically.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://submagic.co" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CATEGORY: AI SOCIAL MEDIA VIDEO TOOLS -->
+        <section class="category-section fade-up" id="social-media">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-share-nodes"></i> AI Social Media Video Tools</h2>
+                    <p>Specialized tools for TikTok, Instagram Reels, LinkedIn, and high-performance marketing videos.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- SkyReels -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">SR</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>SkyReels</h3><p>Multi-modal platform integrating Google Veo 3.1 and Sora 2, designed for daily publishing on TikTok and Reels.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://skyreels.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Predis.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Predis.ai</h3><p>AI social media content generator, scheduler, and analytics assistant. Create branded videos in seconds.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://predis.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Lumen5 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">L5</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Lumen5</h3><p>Turns blog posts and text into branded social videos. Optimized for LinkedIn, Facebook, and Instagram.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://lumen5.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Creatify AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Creatify AI</h3><p>AI video ad creation platform for e-commerce. Features product avatars and instant cinematic product shots.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://creatify.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Blaze AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">B</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Blaze AI</h3><p>Multi-platform performance content engine for LinkedIn, Twitter/X, and TikTok. Built for creators.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://blaze.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 5: AI VIDEO ENHANCEMENT -->
+        <section class="category-section fade-up" id="enhancement">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-expand"></i> AI Video Enhancement & Upscaling</h2>
+                    <p>Professional tools for upscaling, denoising, and restoring video quality to 4K and beyond.</p>
+                </div>
+                <span class="tool-count">6 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Topaz -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">T</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Topaz Video AI</h3><p>The gold standard for video upscaling. Professional-grade restoration, denoising, and frame interpolation up to 8K.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://topazlabs.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Aiarty -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">A</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Aiarty Video Enhancer</h3><p>Combines AI denoise, deblur, and upscaling (HD to 4K) with frame interpolation and SDR-to-HDR conversion.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://aiarty.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- WaveSpeedAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">API</span></div>
+                    </div>
+                    <div class="card-info"><h3>WaveSpeedAI</h3><p>API-based fast, high-quality video upscaling using real-time diffusion-based super-resolution frameworks.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://wavespeed.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Nero AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">N</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Nero AI Video Upscaler</h3><p>Intelligent video upscaler that increases frame rate and enhances visual clarity for old or low-res footage.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://nero.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- REZup V2 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">R</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>REZup V2</h3><p>Specialist video and animation upscaling tool for professional post-production and VFX pipelines.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://revisionfx.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- HitPaw -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold;">H</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>HitPaw AI</h3><p>Powerful AI video enhancer for sharpening low-res videos and enhancing facial details with simple workflow.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://hitpaw.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 6: AI DUBBING & VOICEOVER -->
+        <section class="category-section fade-up" id="dubbing">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-language"></i> AI Dubbing & Voiceover</h2>
+                    <p>Localize your content for the world with perfect multilingual dubbing and voice cloning.</p>
+                </div>
+                <span class="tool-count">6 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- ElevenLabs -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">11</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>ElevenLabs</h3><p>Industry-leading AI voice synthesis and cloning. Generates ultra-realistic voiceovers and dubbing in 30+ languages.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Rask -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">R</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Rask AI</h3><p>AI video localization and dubbing platform. Translates, dubs, and lip-syncs content into 130+ languages.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://rask.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Dubverse -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">DV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Dubverse</h3><p>AI-driven video dubbing and localization platform for 30+ languages. Supports 450+ realistic AI voices.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://dubverse.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Papercup -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Papercup</h3><p>AI video translation with natural-sounding voiceovers and human-in-the-loop QA for high accuracy.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://papercup.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Murf AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">M</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Murf AI</h3><p>Studio-quality AI voiceovers for corporate and training content. Powerful text-to-speech studio with 120+ voices.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://murf.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Camb.AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Camb.AI</h3><p>Automated AI dubbing and localization with high-fidelity voice cloning for ultra-realistic performance.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://camb.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CATEGORY: AI SUBTITLE & CAPTION TOOLS -->
+        <section class="category-section fade-up" id="subtitles">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-closed-captioning"></i> AI Subtitle & Caption Tools</h2>
+                    <p>Generate, translate, and animate video captions automatically for global engagement.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Pippit -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Pippit Auto Caption</h3><p>One-click auto-caption generator for TikTok and Reels with speaker separation and multilingual support.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://pippit.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Capsula AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Capsula AI</h3><p>AI-powered creative partner for generating stunning animated captions directly from your iPhone.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://capsula.app" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- SubtitleBee -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fff; color:#000; font-weight:bold;">SB</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>SubtitleBee</h3><p>Automatic subtitle generator with diverse animated text options tailored for social media viral content.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://subtitlebee.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- SubtitleAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">S</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Source</span></div>
+                    </div>
+                    <div class="card-info"><h3>SubtitleAI</h3><p>Open-source tool for summarizing YouTube videos, generating scene descriptions, and creating translated subtitles.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.4</span></div><a href="https://github.com/oztrkoguz/SubtitleAI" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-section fade-up" id="animation">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-person-running"></i> AI Animation & MoCap</h2>
+                    <p>Generate 2D/3D animations and capture high-fidelity motion from any video source.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Cascadeur -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">C</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Cascadeur</h3><p>Physics-based, AI-assisted 3D keyframe animation software. Uses neural networks for AutoPosing and auto-physics.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://cascadeur.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- DeepMotion -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">DM</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>DeepMotion</h3><p>AI-powered markerless motion capture. Turns 2D video into 3D animations for characters in real-time.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://deepmotion.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Move AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">M</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Move AI</h3><p>Advanced markerless motion capture using video. Converts videos into precise 3D motion data for professional pipelines.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://move.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- iClone -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">iC</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>iClone 8</h3><p>Real-time 3D animation with Video Mocap features to convert videos into editable 3D motions and facial expressions.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://reallusion.com/iclone" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Animaker -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f97316; color:#fff; font-weight:bold;">A</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Animaker AI</h3><p>DIY animation tool with AI features for creating 2D animated and live-action videos with simple drag-and-drop.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://animaker.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 8: AI YOUTUBE AUTOMATION -->
+        <section class="category-section fade-up" id="youtube">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-brands fa-youtube"></i> AI YouTube Automation</h2>
+                    <p>Tools for script writing, thumbnail generation, and automated faceless channel production.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- InVideo AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">IV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>InVideo AI</h3><p>All-in-one platform that turns a prompt into a fully-produced video with script, scenes, voiceover, and music.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://invideo.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Pictory -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Pictory</h3><p>Converts long text and blog posts into engaging videos automatically. Ideal for repurposing content for YouTube.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://pictory.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- VidIQ -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">Vi</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>VidIQ AI</h3><p>YouTube growth and SEO tool with AI-powered keyword research, video optimization, and trend analysis.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://vidiq.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- TubeBuddy -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ef4444; color:#fff; font-weight:bold;">TB</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>TubeBuddy</h3><p>AI-powered YouTube assistant for SEO, bulk processing, and thumbnail optimization to boost channel performance.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://tubebuddy.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: AI SCREEN RECORDING & PRESENTATION -->
+        <section class="category-section fade-up" id="screen-recording">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-desktop"></i> AI Screen Recording & Presentation</h2>
+                    <p>AI-assisted screen capture, walkthrough guides, and interactive presentation creation.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Loom AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">L</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Loom AI</h3><p>Records screen and camera. AI auto-summarizes, removes filler words, and adds chapter markers automatically.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://loom.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Tella -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">T</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Tella</h3><p>Advanced screen recorder and video editor for demos and tutorials with professional AI-assisted edits.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://tella.tv" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Guidde -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">G</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Guidde</h3><p>AI-powered tool for capturing workflows, creating SOPs, and building advanced video walkthrough guides.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://guidde.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Prezi AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">P</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info"><h3>Prezi AI</h3><p>AI-powered presentation software with video integration. Creates dynamic, interactive video presentations.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://prezi.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: AI LIVE VIDEO & STREAMING -->
+        <section class="category-section fade-up" id="live-streaming">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-tower-broadcast"></i> AI Live Video & Streaming</h2>
+                    <p>Enhance your live streams and webcam video in real-time with AI-powered tools.</p>
+                </div>
+                <span class="tool-count">3 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- NVIDIA Broadcast -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#76b900; color:#fff; font-weight:bold;">NV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info"><h3>NVIDIA Broadcast</h3><p>Real-time AI audio/video enhancement: noise removal, virtual background, auto-framing, and eye contact.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://nvidia.com/broadcast" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Streamlabs AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#31c5f0; color:#fff; font-weight:bold;">SL</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info"><h3>Streamlabs AI Assistant</h3><p>Intelligent AI agent for streamers that assists with co-hosting, production, and real-time troubleshooting.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://streamlabs.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- OBS Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">OBS</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Source</span></div>
+                    </div>
+                    <div class="card-info"><h3>OBS Studio AI</h3><p>Open-source streaming software with AI plugins for background removal, noise suppression, and more.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://obsproject.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY: OPEN-SOURCE AI VIDEO TOOLS -->
+        <section class="category-section fade-up" id="open-source">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-code-branch"></i> Open-Source AI Video Tools</h2>
+                    <p>Self-hosted, transparent, and community-driven AI video generation and editing systems.</p>
+                </div>
+                <span class="tool-count">7 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- OpenShorts -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">OS</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Docker</span></div>
+                    </div>
+                    <div class="card-info"><h3>OpenShorts.app</h3><p>Free AI video platform with Clip Generator, AI Actors, and YouTube Studio integration for automated shorts.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://github.com/mutonby/openshorts" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- OpenReels -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">OR</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">GitHub</span></div>
+                    </div>
+                    <div class="card-info"><h3>OpenReels</h3><p>End-to-end pipeline: research, script, voiceover, visuals, and assembly for publish-ready short videos.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://github.com/tsensei/OpenReels" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Wan2.2 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">W</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Weights</span></div>
+                    </div>
+                    <div class="card-info"><h3>Wan2.2 (Alibaba)</h3><p>Advanced large-scale video generative model using MoE diffusion architecture for high-fidelity video creation.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://github.com/Wan-AI/Wan2.2" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Kandinsky -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">K</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Source</span></div>
+                    </div>
+                    <div class="card-info"><h3>Kandinsky 5.0</h3><p>Top-ranked open-source text-to-video model capable of generating high-fidelity artistic video clips.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://github.com/ai-forever/KandinskyVideo" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- HunyuanVideo -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">HV</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Open Source</span></div>
+                    </div>
+                    <div class="card-info"><h3>HunyuanVideo</h3><p>Competitive open-source video generation model from Tencent with strong prompt understanding.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://github.com/Tencent/HunyuanVideo" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Duix-Avatar -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">DA</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">GitHub</span></div>
+                    </div>
+                    <div class="card-info"><h3>Duix-Avatar</h3><p>Open-source toolkit for offline avatar video generation and digital human cloning with 12K+ stars.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://github.com/braid-group/duix" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- YumCut -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">YC</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">GitHub</span></div>
+                    </div>
+                    <div class="card-info"><h3>YumCut</h3><p>Free, open-source AI short video generator for TikTok and Reels using Next.js and local-first pipeline.</p></div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://github.com/IgorShadurin/app.yumcut.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+                <p>The operating system for the AI ecosystem. Discover, compare, and build with the best AI tools.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="#">Categories</a>
+                <a href="#">Workflows</a>
+                <a href="#">API Hub</a>
+                <a href="#">Compare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Submit a Tool</a>
+                <a href="#">AI Glossary</a>
+                <a href="#">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DiscoverAI. All rights reserved. The future is now.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particle Animation Script -->
+    <script>
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let w, h;
+        let mouse = { x: null, y: null, radius: 150 };
+
+        function init() {
+            w = canvas.width = canvas.parentElement.offsetWidth;
+            h = canvas.height = canvas.parentElement.offsetHeight;
+            particles = [];
+            for (let i = 0; i < 80; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                this.color = `rgba(139, 92, 246, ${Math.random() * 0.2 + 0.05})`;
+                this.originalX = this.x;
+                this.originalY = this.y;
+            }
+            update() {
+                // Movement
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Mouse Interaction
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < mouse.radius) {
+                        const forceDirectionX = dx / distance;
+                        const forceDirectionY = dy / distance;
+                        const maxDistance = mouse.radius;
+                        const force = (maxDistance - distance) / maxDistance;
+                        const directionX = forceDirectionX * force * 5;
+                        const directionY = forceDirectionY * force * 5;
+                        this.x -= directionX;
+                        this.y -= directionY;
+                    }
+                }
+
+                // Boundaries
+                if (this.x > w) this.x = 0;
+                if (this.x < 0) this.x = w;
+                if (this.y > h) this.y = 0;
+                if (this.y < 0) this.y = h;
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, w, h);
+            
+            // Draw connections
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 120) {
+                        ctx.strokeStyle = `rgba(139, 92, 246, ${0.15 * (1 - distance / 120)})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        window.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        init();
+        animate();
+    </script>
+
+    <script src="assets/js/discover.js"></script>
+</body>
+</html>

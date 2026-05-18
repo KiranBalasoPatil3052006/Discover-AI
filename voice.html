@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice & Speech Tools Hub | DiscoverAI</title>
+    <meta name="description" content="Explore the best AI text-to-speech, voice cloning, speech-to-text, real-time voice agents, and audio enhancers. Accelerating voice intelligence in 2026.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/voice.css">
+</head>
+<body class="category-page">
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-top" style="background: radial-gradient(ellipse, rgba(16, 185, 129, 0.15), transparent 70%);"></div>
+    <div class="bg-glow bg-glow-mid" style="background: radial-gradient(ellipse, rgba(20, 184, 166, 0.12), transparent 70%);"></div>
+
+    <!-- 1. PREMIUM NAVBAR -->
+    <nav class="premium-navbar">    
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <a href="discover.html" class="nav-link">Home</a>
+                <a href="coding.html" class="nav-link">Coding</a>
+                <a href="website-builders.html" class="nav-link">Builders</a>
+                <a href="video.html" class="nav-link">Video AI</a>
+                <a href="image.html" class="nav-link">Image AI</a>
+                <a href="voice.html" class="nav-link active">Voice AI</a>
+                <a href="music.html" class="nav-link">Music AI</a>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="login.html" class="btn-ghost">Log in</a>
+                <a href="signup.html" class="btn-primary" style="background: linear-gradient(135deg, var(--voice-accent), var(--voice-accent-secondary));">Join Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="category-hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content fade-up">
+            <span class="badge" style="background: rgba(16, 185, 129, 0.1); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.2);">Vocal Intelligence Ecosystem 2026</span>
+            <h1>AI <span class="text-gradient" style="background: linear-gradient(90deg, #10b981, #14b8a6, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Voice & Speech</span> Hub</h1>
+            <p>Discover, search, and build with the best AI text-to-speech generators, high-fidelity voice cloning, transcription APIs, low-latency call agents, and audio enhancers. Accelerating voice intelligence in 2026.</p>
+            
+            <div class="search-bar-container">
+                <div class="search-wrap">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-microphone"></i>
+                        <input type="text" id="toolSearch" placeholder="Search 65+ voice cloning, TTS generators, call agents...">
+                        <button class="btn-search">Search Hub</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. QUICK FILTERS -->
+    <section class="filters-section fade-up">
+        <div class="filter-group">
+            <button class="filter-btn active" data-category="all">All Ecosystem</button>
+            <button class="filter-btn" data-category="tts">Text-to-Speech</button>
+            <button class="filter-btn" data-category="cloning">Voice Cloning</button>
+            <button class="filter-btn" data-category="stt">Speech-to-Text</button>
+            <button class="filter-btn" data-category="dubbing">Dubbing & Translation</button>
+            <button class="filter-btn" data-category="changers">Voice Changers</button>
+            <button class="filter-btn" data-category="podcast-narration">Podcast & Narration</button>
+            <button class="filter-btn" data-category="conversational-agents">Voice Agents</button>
+            <button class="filter-btn" data-category="call-center">Business Voice AI</button>
+            <button class="filter-btn" data-category="enhancement">Audio Enhancement</button>
+            <button class="filter-btn" data-category="real-time">Real-Time Voice</button>
+            <button class="filter-btn" data-category="singing-vocals">Singing & Vocals</button>
+            <button class="filter-btn" data-category="accessibility">Accessibility</button>
+            <button class="filter-btn" data-category="open-source">Open Source</button>
+            <button class="filter-btn" data-category="automation">Voice Automation</button>
+        </div>
+    </section>
+
+    <!-- 4. TOOLS ECOSYSTEM -->
+    <main id="tools-ecosystem" class="tools-container">
+        
+        <!-- CATEGORY 1: AI TEXT-TO-SPEECH (TTS) TOOLS -->
+        <section class="category-section fade-up" id="tts">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-volume-high"></i> AI Text-to-Speech (TTS) Tools</h2>
+                    <p>AI systems that convert written text into natural-sounding, emotionally expressive human speech.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- ElevenLabs -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold;">El</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs</h3>
+                        <p>Industry-leading AI voice synthesis platform. Generates hyper-realistic speech with emotional control, custom cloning, and 32+ language options.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- PlayHT -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4f46e5; color:#fff; font-weight:bold;">Ph</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>PlayHT (PlayAI)</h3>
+                        <p>Versatile AI speech engine featuring 900+ voices across 140+ languages. Excellent for high-speed dynamic audio streams and podcasts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://play.ht" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Murf AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#059669; color:#fff; font-weight:bold;">Mr</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Murf AI</h3>
+                        <p>All-in-one studio mapping text-to-speech with video timelines. Integrates drag-and-drop narration controls, making it popular for e-learning creators.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://murf.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- WellSaid Labs -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#10b981; font-weight:bold;">Ws</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>WellSaid Labs</h3>
+                        <p>Enterprise-grade AI voice platform built for high-end creative work. Focuses on premium brand voices and absolute pronunciation calibration.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://wellsaid.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- LOVO AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f43f5e; color:#fff; font-weight:bold;">Lv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>LOVO AI (Genny)</h3>
+                        <p>Web-based voice and design application, offering 500+ emotional voices in 100 languages along with custom visual avatar components.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://lovo.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 2: AI VOICE CLONING TOOLS -->
+        <section class="category-section fade-up" id="cloning">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-clone"></i> AI Voice Cloning Tools</h2>
+                    <p>Replicate specific human vocal characteristics from brief training samples with emotional preservation.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- ElevenLabs Voice Cloning -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold;">El</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Freemium</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs Voice Cloning</h3>
+                        <p>Market-leader providing instant 1-minute clones and hyper-realistic 30-minute studio professional voice duplications across 32 languages.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Resemble AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#10b981; font-weight:bold;">Re</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Resemble AI</h3>
+                        <p>Enterprise voice cloner with rapid 10-second vocal models. Features high dialect adaptation, cross-language cloning, and security deepfake checks.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://resemble.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- OpenVoice -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Ov</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>OpenVoice (MyShell)</h3>
+                        <p>Free, MIT-licensed instant voice cloner. Enables granular parameter control over pitch, styling details, accents, and emotional inflections.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://github.com/myshell-ai/OpenVoice" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Speechify Cloning -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Sf</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Speechify Voice Cloning</h3>
+                        <p>High-end voice cloning designed for personal productivity. Converts scanned pages and PDF articles to your own custom cloned narrators.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://speechify.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- XTTS -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Xt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>XTTS (Coqui)</h3>
+                        <p>Advanced open-weights multi-language voice cloner. Runs locally on standard GPUs to duplicate vocal traits from 3-second samples.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 3: AI SPEECH-TO-TEXT (STT) TOOLS -->
+        <section class="category-section fade-up" id="stt">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-file-audio"></i> AI Speech-to-Text (STT) Tools</h2>
+                    <p>High-speed transcription APIs and meeting applications mapping spoken content to accurate written text.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Deepgram -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Dg</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Deepgram</h3>
+                        <p>High-performance Speech-to-Text API built specifically for streaming. Nova-3 model offers lightning speed with ~6% Word Error Rate.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://deepgram.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- AssemblyAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#6366f1; color:#fff; font-weight:bold;">As</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>AssemblyAI</h3>
+                        <p>Comprehensive Speech AI platform. Universal-1 models extract high-accuracy transcriptions along with sentiment analysis and topic tracking.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://assemblyai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- OpenAI Whisper -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10a37f; color:#fff; font-weight:bold;">Wh</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>OpenAI Whisper</h3>
+                        <p>Highly accurate open-weights speech recognition model supporting 99 languages. Extremely resilient to accent variations and background noise.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://platform.openai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Otter.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0ea5e9; color:#fff; font-weight:bold;">Ot</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Otter.ai</h3>
+                        <p>AI meeting helper that joins video conferences (Zoom, Teams, Meet) automatically to transcribe dialogue and extract calendar summaries.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://otter.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Fireflies AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f59e0b; color:#fff; font-weight:bold;">Ff</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Fireflies.ai</h3>
+                        <p>Smart meeting assistant focusing on automated notes, CRM action integrations, and topic search across team call archives.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://fireflies.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 4: AI DUBBING & TRANSLATION TOOLS -->
+        <section class="category-section fade-up" id="dubbing">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-language"></i> AI Dubbing & Translation Tools</h2>
+                    <p>Translate and dub media files into 130+ languages, preserving original vocal tones and aligning lip movement.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Rask AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ec4899; color:#fff; font-weight:bold;">Rk</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Rask AI</h3>
+                        <p>Premium video localization platform supporting 130+ languages. Auto-clones speaker tones and executes advanced lipsync alignments.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://rask.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Dubverse -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#6366f1; color:#fff; font-weight:bold;">Dv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Dubverse</h3>
+                        <p>Accessible AI dubbing platform supporting 60+ languages with 450+ voices. Features online subtitle alignments and quick creation workflows.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://dubverse.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Papercup -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">Pc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Papercup</h3>
+                        <p>AI translation suite loaded with human quality assurance layers. Provides studio-level dubbing results for commercial channels.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://papercup.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Deepdub -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Dd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Deepdub</h3>
+                        <p>Hollywood-grade media dubbing designed for television networks and movie studios. Focuses on full emotional voice preservation.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://deepdub.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- ElevenLabs Dubbing -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold;">El</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs Dubbing</h3>
+                        <p>Seamlessly translates any video while preserving the exact voice of the speaker. Features fast batch exports in 29+ languages.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 5: AI VOICE CHANGER TOOLS -->
+        <section class="category-section fade-up" id="changers">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-sliders"></i> AI Voice Changer Tools</h2>
+                    <p>Real-time vocal modulators changing speaking traits instantly during streaming, gaming, or voice calls.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Voicemod -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#10b981; font-weight:bold;">Vm</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Voicemod</h3>
+                        <p>The leading real-time desktop voice changer and soundboard. Offers <50ms latency filters integrating with Discord and OBS.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://voicemod.net" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Voice.ai -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Va</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Voice.ai</h3>
+                        <p>Innovative desktop vocal changer enabling users to train customized reference models for gamer and streamer audio streams.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://voice.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- MagicMic -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Mm</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>MagicMic</h3>
+                        <p>Simple real-time voice shifting program hosting 600+ sound effects and quick-select presets for online communication.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.4</span></div>
+                        <a href="https://imyfone.com/magicmic" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Altered Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">As</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Altered Studio</h3>
+                        <p>Professional desktop editor designed to modify vocal dialogue into distinct vocal stems for voice actors and game devs.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://altered.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 6: AI PODCAST & NARRATION TOOLS -->
+        <section class="category-section fade-up" id="podcast-narration">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-podcast"></i> AI Podcast & Narration Tools</h2>
+                    <p>Script-to-audio creation boards and smart transcription editors to record, modify, and publish spoken dialogue.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Wondercraft AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ec4899; color:#fff; font-weight:bold;">Wc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Wondercraft AI</h3>
+                        <p>Creative script-to-audio platform generating complete multi-host podcast episodes and audiobooks without microphone recording.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://wondercraft.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Podcastle -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Pd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Podcastle</h3>
+                        <p>SaaS platform matching 4K remote recording with AI "Magic Dust" echo isolations and automated text-to-speech narrations.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://podcastle.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Adobe Podcast AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#f43f5e; color:#fff; font-weight:bold;">Ap</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Adobe Podcast AI</h3>
+                        <p>Web-first suite hosting class-defining "Enhance Speech" noise cancellations and automated online microphone calibration tests.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://podcast.adobe.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Descript -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">Ds</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Descript</h3>
+                        <p>Revolutionary editor allowing users to modify voice and video tracks simply by editing transcript files. Includes Overdub cloning.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://descript.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Cleanvoice AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Cv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Cleanvoice AI</h3>
+                        <p>Specialized podcast editor that auto-deletes stutter sounds, silent gaps, lip smacks, and filler words ("um", "ah", "like").</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://cleanvoice.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 7: AI CONVERSATIONAL VOICE AGENTS -->
+        <section class="category-section fade-up" id="conversational-agents">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-headset"></i> AI Conversational Voice Agents</h2>
+                    <p>Developer-first voice pipelines to run dynamic, low-latency inbound and outbound telephone calling agents.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Bland AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Bl</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Bland AI</h3>
+                        <p>Developer call platform hosting structured Conversational Pathways, dynamic CRM webhooks, and secure SOC2/HIPAA voice pipelines.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://bland.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Vapi AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">Vp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Vapi AI</h3>
+                        <p>Startups calling infrastructure, bridging dynamic LLM logic, custom TTS engines, analytics, and telephony concurrency at low cost.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://vapi.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Retell AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Rt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Retell AI</h3>
+                        <p>Highly intuitive appointment calling builder offering very fast 1.79-second response latencies and custom two-way SMS features.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://retellai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Synthflow AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Sf</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Synthflow AI</h3>
+                        <p>No-code voice creator for automated calling. Links HubSpot, GHL, and Salesforce with highly realistic business dialogue agents.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://synthflow.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 8: AI CALL CENTER & BUSINESS VOICE AI -->
+        <section class="category-section fade-up" id="call-center">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-building"></i> AI Call Center & Business Voice AI</h2>
+                    <p>Enterprise voice intelligence suites designed to manage scalable customer support, sales pipelines, and analytics.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- PolyAI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold;">Py</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>PolyAI</h3>
+                        <p>Enterprise calling automation system. Manages complex multi-topic phone queries safely with HIPAA/SOC2 compliance.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://poly.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Observe.AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Ob</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Observe.AI</h3>
+                        <p>Enterprise QA conversation portal, supplying contact centers with real-time agent guidelines and dialer dashboards.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://observe.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Dialpad AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#5b21b6; color:#fff; font-weight:bold;">Dp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Dialpad AI</h3>
+                        <p>Comprehensive business phone service that auto-sends call transcripts, real-time action suggestions, and sentiment scores.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://dialpad.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- RingCentral AIR -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0284c7; color:#fff; font-weight:bold;">Rc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RingCentral AIR</h3>
+                        <p>Next-gen agentic voice portal handling continuous booking calls with contextual human handoff gates.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://ringcentral.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Talkdesk AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#9333ea; color:#fff; font-weight:bold;">Td</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Talkdesk AI</h3>
+                        <p>Enterprise cloud dialer mapping smart routing profiles, generative voice responders, and robust call logging.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div>
+                        <a href="https://talkdesk.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 9: AI AUDIO ENHANCEMENT TOOLS -->
+        <section class="category-section fade-up" id="enhancement">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Audio Enhancement Tools</h2>
+                    <p>Clean ambient noise, cancel microphone echoes, balance frequencies, and output studio-grade audio quality.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Krisp -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#10b981; font-weight:bold;">Kr</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Krisp</h3>
+                        <p>Market-leader in two-way real-time noise cancellation, muting click sounds, barking, and fan hums on Zoom and Teams calls.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://krisp.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Adobe Enhance Speech -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#fa0f00; color:#fff; font-weight:bold;">Ae</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Adobe Enhance Speech</h3>
+                        <p>Beautiful web-based clean-up tool, converting blurry mobile recordings into professional soundproof studio-grade audio.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://podcast.adobe.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Cleanvoice AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Cv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Cleanvoice AI</h3>
+                        <p>Specialized editor removing clicking noises, stutter elements, mouth sounds, and awkward pauses in bulk audio folders.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://cleanvoice.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Auphonic -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#d97706; color:#fff; font-weight:bold;">Au</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Auphonic</h3>
+                        <p>Complete post-production audio web service, optimizing sound leveling, loudness settings, and target peak limits automatically.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://auphonic.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 10: AI REAL-TIME VOICE AI -->
+        <section class="category-section fade-up" id="real-time">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-clock"></i> AI Real-Time Voice AI</h2>
+                    <p>Streaming APIs built with ultra-low response latencies for interactive call agent systems and companions.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- OpenAI Realtime API -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10a37f; color:#fff; font-weight:bold;">Or</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>OpenAI Realtime API</h3>
+                        <p>WebSocket-based WebRTC pipeline linking Whisper transcription, GPT-4o logic, and custom speech engines into single-session flows.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://platform.openai.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Deepgram Voice Agent API -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Dg</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Deepgram Voice Agent API</h3>
+                        <p>Cost-effective end-to-end loop unifying Nova-3 STT, dynamic LLM prompts, and Aura-2 TTS into ultra-low latency streams.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://deepgram.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- ElevenLabs Conversational AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e1b4b; color:#fff; font-weight:bold;">El</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs Conversational AI</h3>
+                        <p>Combines hyper-realistic custom TTS models with deep LLM call integrations, yielding high-fidelity conversation streams.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Cartesia -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Ca</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Cartesia (Sonic API)</h3>
+                        <p>Superfast state-space speech synthesis engine, delivering high-fidelity conversational audio with ~150ms latencies.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://cartesia.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 11: AI SINGING & VOCAL GENERATION TOOLS -->
+        <section class="category-section fade-up" id="singing-vocals">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-music"></i> AI Singing & Vocal Generation Tools</h2>
+                    <p>AI vocalists, DAW integrations, and text-to-song generation studios designed for modern music production.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Synthesizer V -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">Sv</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Synthesizer V Studio</h3>
+                        <p>The standard in AI singing synthesis. Generates realistic, fully controllable vocal performances from MIDI tracks and lyric files.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div>
+                        <a href="https://dreamtonics.com/synthesizerv" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- ACE Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#10b981; font-weight:bold;">Ac</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ACE Studio</h3>
+                        <p>All-in-one AI vocal workshop containing 140+ royalty-free models, text-to-singing controls, and midi calibrations.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://acestudio.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Kits AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Kt</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Kits.ai</h3>
+                        <p>Web-based voice-to-voice processor. Houses licensed artist libraries and robust tools to train custom singer profiles.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://kits.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Suno AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Su</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Suno AI</h3>
+                        <p>State-of-the-art music engine, composing complete high-fidelity songs with fully harmonized lyrics and vocals from brief prompts.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://suno.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Udio AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">Ud</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Udio AI</h3>
+                        <p>Elite musical generator crafting highly textured vocal compositions, pattern extensions, and clean stems across multiple genres.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://udio.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 12: AI ACCESSIBILITY VOICE TOOLS -->
+        <section class="category-section fade-up" id="accessibility">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-universal-access"></i> AI Accessibility Voice Tools</h2>
+                    <p>Read-aloud document assistants and OCR audio processors designed to support inclusive accessibility needs.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Speechify -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#3b82f6; color:#fff; font-weight:bold;">Sp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Speechify</h3>
+                        <p>The leading accessibility reading utility. Automatically scans PDFs, emails, and books using OCR to read them in clear voices.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://speechify.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- NaturalReader -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#10b981; color:#fff; font-weight:bold;">Nr</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>NaturalReader</h3>
+                        <p>Highly praised educational text reader, featuring dyslexia-friendly fonts, web widgets, and one-time licensing options.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://naturalreaders.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Voice Dream Reader -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ea580c; color:#fff; font-weight:bold;">Vd</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Voice Dream Reader</h3>
+                        <p>Premium mobile accessibility reading engine. Adapts auto-scrolling speeds, margin sizes, and word highlighting for readers.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://voicedream.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Microsoft Immersive Reader -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#00a4ef; color:#fff; font-weight:bold;">Ms</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Microsoft Immersive Reader</h3>
+                        <p>Integrated educational tool utilizing clear voice outputs, syntax tagging, and picture dictionaries to maximize accessibility.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://microsoft.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 13: OPEN-SOURCE AI VOICE TOOLS -->
+        <section class="category-section fade-up" id="open-source">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-code"></i> Open-Source AI Voice Tools</h2>
+                    <p>Self-hosted, locally run vocal models running on CPU/GPU hardware to handle secure and offline voice operations.</p>
+                </div>
+                <span class="tool-count">7 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Whisper.cpp -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#111827; color:#fff; font-weight:bold;">Wc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Whisper.cpp</h3>
+                        <p>High-performance C++ port of Whisper. Highly optimized for low memory usage, running efficiently locally on standard CPUs.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div>
+                        <a href="https://github.com/ggml-org/whisper.cpp" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Coqui TTS -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Cq</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Coqui TTS</h3>
+                        <p>Complete deep learning offline toolkit for speech synthesis, supporting custom model training pipelines and fast voice clones.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://github.com/coqui-ai/TTS" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- ChatTTS -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#22c55e; font-weight:bold;">Ct</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ChatTTS</h3>
+                        <p>Conversationally optimized offline model. Excels at generating dynamic dialogue with natural laughter and conversational fillers.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://github.com/2noise/ChatTTS" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Piper TTS -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1e3a8a; color:#fff; font-weight:bold;">Pp</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Piper TTS</h3>
+                        <p>Extremely lightweight and fast neural offline generator, designed specifically to run voice pipelines on Raspberry Pi modules.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://github.com/rhasspy/piper" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Bark -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#000; color:#fff; font-weight:bold;">Ba</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Bark (Suno)</h3>
+                        <p>Highly creative generative model producing expressive narrative intonations, soft giggling sounds, and simple singing clips.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Tortoise-TTS -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">To</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Tortoise-TTS</h3>
+                        <p>Quality-first multi-voice speech synthesis system. Prioritizes premium expressive speech output over generation speed.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- XTTS-v2 -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#1a1a1a; color:#fff; font-weight:bold;">X2</div></div>
+                        <div class="card-badges"><span class="badge-small badge-oss">Open Source</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>XTTS-v2</h3>
+                        <p>Elite open model executing multi-language speech generations, voice cloning, and audio adaptations entirely locally.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://github.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY 14: AI VOICE AUTOMATION TOOLS -->
+        <section class="category-section fade-up" id="automation">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-gears"></i> AI Voice Automation Tools</h2>
+                    <p>Omnichannel agents, lead scheduling flows, and no-code voice triggers for complex business operations.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Sendbird Voice AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#6366f1; color:#fff; font-weight:bold;">Sb</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Sendbird Voice AI</h3>
+                        <p>Voice automation solution built for dynamic in-app customer support, syncing omnichannel messages across SMS and live chat.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://sendbird.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- RingCentral AIR -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#0284c7; color:#fff; font-weight:bold;">Rc</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RingCentral AIR</h3>
+                        <p>Autonomous customer call receiver, auto-scheduling appointments and qualifying lead responses 24/7.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://ringcentral.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Lindy Gaia -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#4b5563; color:#fff; font-weight:bold;">Lg</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Lindy Gaia</h3>
+                        <p>No-code agent builder using Deepgram Flux, allowing creators to assemble complex, voice-activated dynamic workflows.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div>
+                        <a href="https://lindy.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Blazeo Voice AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#09090b; color:#fff; font-weight:bold;">Bz</div></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Blazeo Voice AI</h3>
+                        <p>Hybrid dialing setup connecting automated speech agents with active live human support desks to optimize sales calendars.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div>
+                        <a href="https://blazeo.ai" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+                <!-- Make.com Voice Automation -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap"><div class="tool-logo" style="background:#ea580c; color:#fff; font-weight:bold;">Mk</div></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Make.com Voice Connect</h3>
+                        <p>Powerful visual node integration pipeline linking ElevenLabs, Vapi, and OpenAI Whisper APIs to automate calling tasks.</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div>
+                        <a href="https://make.com" target="_blank" class="btn-ghost">Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+                <p>The operating system for the AI ecosystem. Discover, compare, and build with the best AI tools.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="#">Categories</a>
+                <a href="#">Workflows</a>
+                <a href="#">API Hub</a>
+                <a href="#">Compare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Submit a Tool</a>
+                <a href="#">AI Glossary</a>
+                <a href="#">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DiscoverAI. All rights reserved. The future is now.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particle Animation Script -->
+    <script>
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let w, h;
+        let mouse = { x: null, y: null, radius: 150 };
+
+        function init() {
+            w = canvas.width = canvas.parentElement.offsetWidth;
+            h = canvas.height = canvas.parentElement.offsetHeight;
+            particles = [];
+            for (let i = 0; i < 80; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                // Soft glowing emerald particles
+                this.color = `rgba(16, 185, 129, ${Math.random() * 0.2 + 0.05})`;
+                this.originalX = this.x;
+                this.originalY = this.y;
+            }
+            update() {
+                // Movement
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Mouse Interaction
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < mouse.radius) {
+                        const forceDirectionX = dx / distance;
+                        const forceDirectionY = dy / distance;
+                        const maxDistance = mouse.radius;
+                        const force = (maxDistance - distance) / maxDistance;
+                        const directionX = forceDirectionX * force * 5;
+                        const directionY = forceDirectionY * force * 5;
+                        this.x -= directionX;
+                        this.y -= directionY;
+                    }
+                }
+
+                // Boundaries
+                if (this.x > w) this.x = 0;
+                if (this.x < 0) this.x = w;
+                if (this.y > h) this.y = 0;
+                if (this.y < 0) this.y = h;
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, w, h);
+            
+            // Draw connections using soft green line traces (Audio wave style)
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 120) {
+                        ctx.strokeStyle = `rgba(16, 185, 129, ${0.15 * (1 - distance / 120)})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        window.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        init();
+        animate();
+    </script>
+
+    <script src="assets/js/discover.js"></script>
+</body>
+</html>

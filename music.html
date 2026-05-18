@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Music Tools Hub | Rhythmic & Generative Intelligence | DiscoverAI</title>
+    <meta name="description" content="Explore the ultimate database of AI music generators, lyric writers, beat makers, vocal synthesis, mastering assistants, and audio separation tools.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/music.css">
+</head>
+<body class="category-page">
+    <!-- Background Glow Effects -->
+    <div class="bg-glow bg-glow-top" style="background: radial-gradient(ellipse, rgba(217, 70, 239, 0.15), transparent 70%);"></div>
+    <div class="bg-glow bg-glow-mid" style="background: radial-gradient(ellipse, rgba(59, 130, 246, 0.12), transparent 70%);"></div>
+
+    <!-- 1. PREMIUM NAVBAR -->
+    <nav class="premium-navbar">    
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+            </div>
+            <div class="nav-center">
+                <a href="discover.html" class="nav-link">Home</a>
+                <a href="coding.html" class="nav-link">Coding</a>
+                <a href="website-builders.html" class="nav-link">Builders</a>
+                <a href="video.html" class="nav-link">Video AI</a>
+                <a href="image.html" class="nav-link">Image AI</a>
+                <a href="voice.html" class="nav-link">Voice AI</a>
+                <a href="music.html" class="nav-link active">Music AI</a>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="login.html" class="btn-ghost">Log in</a>
+                <a href="signup.html" class="btn-primary" style="background: linear-gradient(135deg, var(--music-accent), var(--music-accent-secondary)); border: none;">Join Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="category-hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content fade-up">
+            <span class="badge" style="background: rgba(217, 70, 239, 0.1); color: #f472b6; border: 1px solid rgba(217, 70, 239, 0.2);">Generative Acoustics 2026</span>
+            <h1>AI <span class="text-gradient" style="background: linear-gradient(90deg, #d946ef, #3b82f6, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Music Generation</span> Hub</h1>
+            <p>Explore the complete landscape of AI songwriting, synthesis, mixing, and sound design. Instantly generate, refine, and orchestrate soundscapes.</p>
+            
+            <div class="search-bar-container">
+                <div class="search-wrap">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-music"></i>
+                        <input type="text" id="toolSearch" placeholder="Search for text-to-music, vocal synthesizers, beat makers, or mixing tools...">
+                        <button class="btn-search">Search Music AI</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. FILTERS SECTION -->
+    <section class="filters-section fade-up">
+        <div class="filter-group">
+            <button class="filter-btn active" data-category="all">All Ecosystem</button>
+            <button class="filter-btn" data-category="text-to-music">Text-to-Music</button>
+            <button class="filter-btn" data-category="songwriting">Songwriting</button>
+            <button class="filter-btn" data-category="beat-making">Beat Making</button>
+            <button class="filter-btn" data-category="vocal-synthesis">Vocal Synthesis</button>
+            <button class="filter-btn" data-category="production-assistants">Production Assistants</button>
+            <button class="filter-btn" data-category="mastering">Mastering</button>
+            <button class="filter-btn" data-category="mixing">Mixing</button>
+            <button class="filter-btn" data-category="sound-design">Sound Design</button>
+            <button class="filter-btn" data-category="sound-effects">Sound Effects</button>
+            <button class="filter-btn" data-category="dj-remix">DJ & Remix</button>
+            <button class="filter-btn" data-category="royalty-free">Royalty-Free</button>
+            <button class="filter-btn" data-category="background-music">Background Music</button>
+            <button class="filter-btn" data-category="open-source">Open Source</button>
+            <button class="filter-btn" data-category="content-creators">Content Creators</button>
+        </div>
+    </section>
+
+    <!-- 4. TOOLS ECOSYSTEM -->
+    <main id="tools-ecosystem" class="tools-container">
+        
+        <!-- SECTION 1: AI TEXT-TO-MUSIC GENERATORS -->
+        <section class="category-section fade-up" id="text-to-music">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Text-to-Music Generators</h2>
+                    <p>Generate complete high-fidelity songs, instruments, or loops directly from natural text prompts.</p>
+                </div>
+                <span class="tool-count">10 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Suno -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #1e1b4b, #d946ef);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">S</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Suno AI (v4.5)</h3>
+                        <p>Creates full songs with lyrics, instrumentation, vocals, and song structure in 30 seconds. v4.5 generates up to 8-minute studio-grade 48 kHz tracks.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://suno.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Udio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #090d16, #3b82f6);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">U</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Udio (v1.5)</h3>
+                        <p>Premium AI music generator known for rich timbres and natural-sounding AI vocals. Features "Live Jam" for real-time chord response and sectional inpainting.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://udio.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Mureka -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #000, #ff007a);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Mureka.ai</h3>
+                        <p>Full-stack AI music generation. Turns text or recorded melodies into high-quality tracks with stems, custom voice cloning, and deep music reasoning model.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://mureka.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- ElevenLabs Music -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">11</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs Music</h3>
+                        <p>Text-to-song generation built on legally-cleared, licensed training data. Creates stunning vocals leveraging ElevenLabs' class-leading synthesis.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Sonauto -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #3b82f6, #8b5cf6);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SO</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Sonauto</h3>
+                        <p>Generative AI music platform with granular control. Supports sectional inpainting, song extension, stem exporting, and developer API endpoints.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://sonauto.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Stable Audio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #111;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SA</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Stable Audio</h3>
+                        <p>Stability AI's diffusion-based audio model. Generates rich instrumental background tracks, soundscapes, and textured ambient loops up to 3 minutes.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://stableaudio.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Soundraw -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #2563eb;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SR</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Previews</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Soundraw</h3>
+                        <p>Instantly generate customizable royalty-free instrumentals. Use real-time mini-mixers to modify tempo, instrument density, key, and length.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://soundraw.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Loudly -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #ec4899, #f43f5e);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">L</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Loudly</h3>
+                        <p>AI music generation with modular catalog. Features a rich remix studio to swap genre templates, keys, and arrangements in seconds.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://loudly.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Boomy -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #1a103c;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">B</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Boomy</h3>
+                        <p>Consumer-friendly one-click music generation across EDM, lo-fi, and hip-hop. Directly distributes tracks to Spotify/Apple Music to earn royalties.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://boomy.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Soundful -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000; color: #fff;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SF</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Soundful</h3>
+                        <p>Generate highly-polished, professional background tracks. Export stems and MIDI data directly for refinement inside Ableton, Logic, or FL Studio.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://soundful.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: AI SONGWRITING TOOLS -->
+        <section class="category-section fade-up" id="songwriting">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-feather-pointed"></i> AI Songwriting Tools</h2>
+                    <p>AI assistants designed for lyric generation, rhyming, theme suggestion, and composition ideas.</p>
+                </div>
+                <span class="tool-count">3 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- LyricStudio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #fff; border: 1px solid #ddd;"><span style="color:#d946ef; font-weight:800; font-size:1.3rem;">LS</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>LyricStudio</h3>
+                        <p>Highly interactive lyric writer helping songwriters beat writer's block. Recommends customized rhyming, metaphoric phrases, and thematic direction.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://lyricstudio.net" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- SongR -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #10b981, #059669);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SR</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>SongR</h3>
+                        <p>Generate 60-second music demos instantly. Select a genre, input keyword prompts, edit the AI-generated lyrics, and select your lead vocalist.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://songr.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Splash Music -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #6366f1, #d946ef);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SM</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Splash Music</h3>
+                        <p>Fun, gamified composition engine. Generates instrumental backing tracks and enables training custom voice models on user singing uploads.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://splashmusic.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: AI BEAT MAKING TOOLS -->
+        <section class="category-section fade-up" id="beat-making">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-drum"></i> AI Beat Making Tools</h2>
+                    <p>AI tools specialized for generating rhythms, drum grooves, and loops dynamically.</p>
+                </div>
+                <span class="tool-count">2 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Beatoven -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #e11d48;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">B</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Beatoven.ai</h3>
+                        <p>Generates mood-based BGM with complex rhythms and dynamic changes. Powered by the advanced Maestro music reasoning model (2025).</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://beatoven.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Mubert -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Mubert</h3>
+                        <p>Generates continuous generative loops, beats, and tracks. Perfect for content creators wanting instant background streams customized to key or style.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://mubert.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: AI VOCAL SYNTHESIS & SINGING AI -->
+        <section class="category-section fade-up" id="vocal-synthesis">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-microphone-lines"></i> AI Vocal Synthesis & Singing AI</h2>
+                    <p>Synthesize professional singing voices, generate realistic vocals, and execute voice transformations.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Synthesizer V -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #0f172a;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SV</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Synthesizer V Studio 2 Pro</h3>
+                        <p>The industry standard in professional AI vocal synthesis. Converts MIDI and lyrics into hyper-realistic human singing with precise expression mapping.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://dreamtonics.com/synthesizerv" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- ACE Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #10b981, #3b82f6);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">AS</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ACE Studio 2.0</h3>
+                        <p>Features 140+ royalty-free expressive singing voices, AI-modeled instruments (violins, duduks, trumpets), and ARA-2 DAW plugin support.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://acestudio.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Kits AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000; border: 1px solid #333;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">K</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Kits AI</h3>
+                        <p>Advanced voice-to-voice vocal converter backed by Splice. Train custom vocal models or use officially partnered artist voices legally.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://kits.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Controlla Voice -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #4f46e5;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">CV</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Controlla Voice</h3>
+                        <p>Sing into the application to morph vocal timbres while retaining pitch and performance nuances with custom emotional control parameters.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://controlla.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: AI MUSIC PRODUCTION ASSISTANTS -->
+        <section class="category-section fade-up" id="production-assistants">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-guitar"></i> AI Music Production Assistants</h2>
+                    <p>Enhance arrangement and MIDI composition inside your DAW workflows using smart assistants.</p>
+                </div>
+                <span class="tool-count">4 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Orb Producer Suite -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">O</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Orb Producer Suite 4</h3>
+                        <p>A smart VST/AU plugin suite generating professional chords, melodies, basslines, and arpeggios that adapt to your DAW's current scale.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://orbplugins.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- AIVA -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #1e1b4b, #3b82f6);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">A</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>AIVA</h3>
+                        <p>Pioneering AI symphonic composer recognized by SACEM. Generates stunning orchestral and cinematic scores across 250+ different styles.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://aiva.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- BandLab -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #ef4444;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">BL</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>BandLab</h3>
+                        <p>Free collaborative DAW with cloud-based AI tools: SongStarter loop generator, smart AutoMix balancing, and automated free mastering modules.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://bandlab.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- RipX -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #111; border: 1px solid #333;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">RX</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RipX DAW 8</h3>
+                        <p>Award-winning AI DAW that separates audio into 6+ distinct stems, enabling deep note-level editing to humanize and polish AI-generated sound tracks.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://hitnmix.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: AI MASTERING TOOLS -->
+        <section class="category-section fade-up" id="mastering">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-sliders"></i> AI Mastering Tools</h2>
+                    <p>Automate the final mastering step to achieve radio-ready loudness, punch, and clarity.</p>
+                </div>
+                <span class="tool-count">3 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- LANDR -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">L</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>LANDR</h3>
+                        <p>Industry-leading automated AI mastering. Upload a WAV, select aesthetic target options (warm, balanced, open, punchy), and download dynamic masters.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://landr.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- iZotope Ozone -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #090d16;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">OZ</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>iZotope Ozone 12</h3>
+                        <p>The studio gold standard. Features Ozone Master Assistant which uses machine learning to profile reference targets, handle low-end, and uncompress vocals.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://izotope.com/ozone" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- eMastered -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #10b981, #d946ef);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">EM</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Preview</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>eMastered</h3>
+                        <p>Web-based mastering engine built by Grammy-winning developers. Offers quick reference-track matching to replicate dynamic profiles of commercial hits.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://emastered.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: AI MIXING TOOLS -->
+        <section class="category-section fade-up" id="mixing">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-wave-square"></i> AI Mixing Tools</h2>
+                    <p>Balance levels, dynamics, and EQ automatically while reducing spectral masking between channels.</p>
+                </div>
+                <span class="tool-count">3 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- iZotope Neutron -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #090d16;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">NE</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>iZotope Neutron 5</h3>
+                        <p>Complete AI-driven mixing suite. Analyzes multitracks to auto-balance gain levels, shape transients, and EQ clashing frequency allocations.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://izotope.com/neutron" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Sonible smart:EQ -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #1e293b;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">S</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Sonible smart:EQ 4</h3>
+                        <p>AI-powered spectral equalizer that analyzes tracks dynamically to eliminate masking, establishing professional balancing on complex mix busses.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://sonible.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- RoEx Automix -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #fff; border:1px solid #ddd;"><span style="color:#3b82f6; font-weight:800; font-size:1.3rem;">RX</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>RoEx Automix AI</h3>
+                        <p>Upload independent instrument stems and let RoEx balance levels, pan placements, and compress dynamics, providing an excellent rough mix starting point.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://roexaudio.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: AI SOUND DESIGN TOOLS -->
+        <section class="category-section fade-up" id="sound-design">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-circle-nodes"></i> AI Sound Design Tools</h2>
+                    <p>Replicate samples, generate custom synthesizer patches, and create organic sound designs using evolutionary AI.</p>
+                </div>
+                <span class="tool-count">2 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Synplant -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #111;"><span style="color:#10b981; font-weight:800; font-size:1.3rem;">SP</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Sonic Charge Synplant 2</h3>
+                        <p>Legendary evolutionary software synthesizer. The AI "Genopatch" engine takes any uploaded audio sample and builds matching synthesizer patch patches automatically.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 5.0</span></div><a href="https://soniccharge.com/synplant" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Sampleson -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #f59e0b, #d946ef);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SF</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Sampleson Funkastic</h3>
+                        <p>An AI-powered generative funk and soul groove plugin that creates authentic electric bass and keyboard performances based on authentic rhythm datasets.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://sampleson.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9: AI SOUND EFFECT GENERATORS -->
+        <section class="category-section fade-up" id="sound-effects">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-bullhorn"></i> AI Sound Effect Generators</h2>
+                    <p>Synthesize production-grade sound effects, atmospheric textures, and Foley loops from descriptive prompts.</p>
+                </div>
+                <span class="tool-count">2 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- ElevenLabs SFX -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">11</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>ElevenLabs SFX (v2)</h3>
+                        <p>Generate clean, professional sound effects up to 30 seconds. Support for seamless looping, perfect for game audio developers and video designers.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://elevenlabs.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Beatoven Maestro SFX -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #e11d48;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">B</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Beatoven Maestro SFX</h3>
+                        <p>Fully licensed generative sound effects model producing Foley and background atmospheres that are 100% cleared for commercial film and media projects.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://beatoven.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 10: AI DJ & REMIX TOOLS -->
+        <section class="category-section fade-up" id="dj-remix">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-compact-disc"></i> AI DJ & Remix Tools</h2>
+                    <p>Extract stems in real-time, prepare harmonic sets, and automate beat transitions.</p>
+                </div>
+                <span class="tool-count">5 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Algoriddim -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #2563eb;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">DJ</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Algoriddim djay Pro AI</h3>
+                        <p>Award-winning professional DJ software. Incorporates "Neural Mix" real-time stem splitting, isolating vocals, drums, and keys instantly during live gigs.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://algoriddim.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Fadr -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #1e1b4b, #3b82f6);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">F</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Fadr</h3>
+                        <p>Highly accessible online remix editor. Automatically extracts high-quality stems, detects keys, tempo, and chord progressions, and generates club mashups.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://fadr.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- DJ Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000; border: 1px solid #333;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">DS</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>DJ.Studio</h3>
+                        <p>Revolutionary DJ set preparation software. Uses smart algorithms to map tracks, automate transitions, and build harmonic, beatmatched studio mixes.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://dj.studio" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- LALAL AI -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #059669;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">LA</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Trial</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>LALAL.AI</h3>
+                        <p>The gold standard in stem separation. Powered by the 6th-generation Andromeda neural network to split raw audio into 10 separate stems with pristine clarity.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://lalal.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Moises -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #1e3a8a;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Moises</h3>
+                        <p>Musician practice platform with 70M+ users. Features AI-driven multi-stem splits, a smart metronome, pitch adjustment, and chord detection overlays.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://moises.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 11: AI ROYALTY-FREE MUSIC TOOLS -->
+        <section class="category-section fade-up" id="royalty-free">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-shield-halved"></i> AI Royalty-Free Music Tools</h2>
+                    <p>Acquire premium soundtracks and loop libraries with verified, ethically-cleared commercial licensing.</p>
+                </div>
+                <span class="tool-count">1 Tool</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Epidemic Sound -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">ES</span></div>
+                        <div class="card-badges"><span class="badge-small badge-paid">Paid</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Epidemic Sound (AI Adapt)</h3>
+                        <p>Premium artist catalog paired with "AI Adapt" technology, which allows creators to alter arrangements and separate backing stems in real time to fit visual content.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://epidemicsound.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 12: AI BACKGROUND MUSIC GENERATORS -->
+        <section class="category-section fade-up" id="background-music">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-headphones"></i> AI Background Music Generators</h2>
+                    <p>Instantly generate atmospheric backing music customized to the specific length and mood of your video content.</p>
+                </div>
+                <span class="tool-count">6 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Beatoven -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #e11d48;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">B</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Beatoven.ai (BGM)</h3>
+                        <p>Features emotional blocks to edit pacing, allowing video editors and podcasters to build dynamic and structured soundtracks with ease.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://beatoven.ai" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Soundraw -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #2563eb;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SR</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Previews</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Soundraw (BGM)</h3>
+                        <p>Generate highly-structured royalty-free instrumental songs. Pre-cleared, ethically-sourced music with an everlasting commercial use license.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://soundraw.io" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Mubert -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Mubert (BGM)</h3>
+                        <p>Creates instant royalty-free atmospheric backing streams. Generate audio dynamically based on length specifications, genre, or mood tags.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://mubert.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Loudly -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #ec4899, #f43f5e);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">L</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Loudly (BGM)</h3>
+                        <p>100K+ royalty-free music assets linked to an intuitive remix studio to generate structured, platform-ready marketing jingles.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://loudly.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Stable Audio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #111;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SA</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Stable Audio (BGM)</h3>
+                        <p>Creates textured electronic backgrounds and high-quality loops up to 3 minutes using state-of-the-art latent diffusion sound models.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://stableaudio.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Soundful -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">SF</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free Tier</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Soundful (BGM)</h3>
+                        <p>High-quality instrumental template studio with over 150+ styles. Features rapid, commercial-ready background audio generation.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://soundful.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 13: OPEN-SOURCE AI MUSIC TOOLS -->
+        <section class="category-section fade-up" id="open-source">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-code-branch"></i> Open-Source AI Music Tools</h2>
+                    <p>Self-host, modify, and experiment with community-led open weight audio algorithms.</p>
+                </div>
+                <span class="tool-count">8 Tools</span>
+            </div>
+            <div class="tool-grid">
+                <!-- Meta MusicGen -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #3b82f6;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Apache 2.0</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Meta MusicGen</h3>
+                        <p>Part of AudioCraft. A high-performance hierarchical Transformer model generating music from text description or melody conditions.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://github.com/facebookresearch/audiocraft" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Riffusion -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #10b981, #d946ef);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">RF</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Riffusion</h3>
+                        <p>Pioneering spectrogram diffusion model that treats audio as images, rebranded as Producer.ai with the Fuzz 2.0 real-time generator engine.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://riffusion.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- OpenAI Jukebox -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #111;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">JB</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">MIT</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>OpenAI Jukebox</h3>
+                        <p>Advanced research neural network that synthesizes music with raw audio, instrumentals, and lyric co-creation across many genres.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.6</span></div><a href="https://github.com/openai/jukebox" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- AudioCraft -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #3b82f6;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">AC</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Apache 2.0</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>AudioCraft (AudioGen)</h3>
+                        <p>Meta's open-source model specialized in text-to-environmental sound effects and textured ambient sounds using EnCodec tokenization.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://github.com/facebookresearch/audiocraft" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Magenta Studio -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #000; color: #fff;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">M</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Apache 2.0</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Magenta Studio</h3>
+                        <p>Google Magenta's open-source suite of MIDI generation models, featuring Ableton Live integration for chords, arpeggios, and beats.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://magenta.tensorflow.org" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Spleeter -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #fff; border: 1px solid #ddd;"><span style="color:#111; font-weight:800; font-size:1.3rem;">SP</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">MIT</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Spleeter (Deezer)</h3>
+                        <p>Pragmatic python-based multi-stem source separator from Deezer. Splitting tracks into 2, 4, or 5 stems at extreme processing speeds.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.9</span></div><a href="https://github.com/deezer/spleeter" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- Basic Pitch -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #10b981;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">BP</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Apache 2.0</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Basic Pitch (Spotify)</h3>
+                        <p>Spotify's open-source audio-to-MIDI transcription system. Converts polyphonic vocal or instrumental audio into editable MIDI notes.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.7</span></div><a href="https://github.com/spotify/basic-pitch" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+                <!-- DrumGAN -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: linear-gradient(135deg, #111, #f59e0b);"><span style="color:#fff; font-weight:800; font-size:1.3rem;">DG</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Research</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>DrumGAN (Sony CSL)</h3>
+                        <p>Generative Adversarial Network designed by Sony CSL for synthesising raw, unique drum hit, snare, and percussion audio waveforms.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.5</span></div><a href="https://github.com/sonycsl/DrumGAN" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 14: AI MUSIC FOR CONTENT CREATORS -->
+        <section class="category-section fade-up" id="content-creators">
+            <div class="section-title-wrap">
+                <div class="title-left">
+                    <h2 class="category-title"><i class="fa-solid fa-users"></i> AI Music for Content Creators</h2>
+                    <p>Explore native integrations and creator utilities customized for high-speed publishing.</p>
+                </div>
+                <span class="tool-count">1 Tool</span>
+            </div>
+            <div class="tool-grid">
+                <!-- YouTube Creator Music -->
+                <div class="coding-card">
+                    <div class="card-top">
+                        <div class="tool-logo-wrap" style="background: #ff0000;"><span style="color:#fff; font-weight:800; font-size:1.3rem;">YT</span></div>
+                        <div class="card-badges"><span class="badge-small badge-free">Free</span></div>
+                    </div>
+                    <div class="card-info">
+                        <h3>YouTube Creator Music</h3>
+                        <p>Incorporates Dream Track and Speech to Song generators inside YouTube Studio. Powered by Google DeepMind's high-fidelity Lyria 2 model.</p>
+                    </div>
+                    <div class="card-footer"><div class="stats"><span><i class="fa-solid fa-star"></i> 4.8</span></div><a href="https://youtube.com" target="_blank" class="btn-ghost">Visit</a></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="discover.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dice-d20"></i></div>
+                    <span class="logo-text">DiscoverAI</span>
+                </a>
+                <p>The operating system for the AI ecosystem. Discover, compare, and build with the best AI tools.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="#">Categories</a>
+                <a href="#">Workflows</a>
+                <a href="#">API Hub</a>
+                <a href="#">Compare</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Submit a Tool</a>
+                <a href="#">AI Glossary</a>
+                <a href="#">Newsletter</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DiscoverAI. All rights reserved. The future is now.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particle Animation Script -->
+    <script>
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let w, h;
+        let mouse = { x: null, y: null, radius: 150 };
+
+        function init() {
+            w = canvas.width = canvas.parentElement.offsetWidth;
+            h = canvas.height = canvas.parentElement.offsetHeight;
+            particles = [];
+            for (let i = 0; i < 80; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                this.color = `rgba(217, 70, 239, ${Math.random() * 0.2 + 0.05})`; // Fuchsia particle glow
+                this.originalX = this.x;
+                this.originalY = this.y;
+            }
+            update() {
+                // Movement
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Mouse Interaction
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < mouse.radius) {
+                        const forceDirectionX = dx / distance;
+                        const forceDirectionY = dy / distance;
+                        const maxDistance = mouse.radius;
+                        const force = (maxDistance - distance) / maxDistance;
+                        const directionX = forceDirectionX * force * 5;
+                        const directionY = forceDirectionY * force * 5;
+                        this.x -= directionX;
+                        this.y -= directionY;
+                    }
+                }
+
+                // Boundaries
+                if (this.x > w) this.x = 0;
+                if (this.x < 0) this.x = w;
+                if (this.y > h) this.y = 0;
+                if (this.y < 0) this.y = h;
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, w, h);
+            
+            // Draw connections
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < 120) {
+                        ctx.strokeStyle = `rgba(217, 70, 239, ${0.15 * (1 - distance / 120)})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        window.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        init();
+        animate();
+    </script>
+
+    <script src="assets/js/discover.js"></script>
+</body>
+</html>
